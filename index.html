@@ -3,7 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>सफलता परीक्षा हब — CGPSC एवं सभी प्रतियोगी परीक्षाएं</title>
+  <title>सफलता परीक्षा हब — CGPSC, व्यापम, SSC, रेलवे, UPSC, TET मॉक टेस्ट एवं नोट्स</title>
+  <meta name="description" content="सफलता परीक्षा हब: CGPSC, छत्तीसगढ़ व्यापम, SSC, रेलवे, UPSC, TET एवं पुलिस/वन परीक्षाओं की तैयारी के लिए फ्री ऑनलाइन मॉक टेस्ट (नेगेटिव मार्किंग सहित), PPT-स्टाइल हिंदी नोट्स (A4 इंक-सेवर प्रिंट), कमज़ोर टॉपिक रिवीज़न डायरी और सिलेबस ट्रैकर।" />
+  <meta name="keywords" content="CGPSC, CG Vyapam, व्यापम, छत्तीसगढ़ सामान्य ज्ञान, मॉक टेस्ट, हिंदी नोट्स, SSC, रेलवे, UPSC, TET, पुलिस परीक्षा, सफलता परीक्षा हब, फ्री टेस्ट सीरीज" />
+  <meta name="author" content="पोखराज पटेल — सफलता परीक्षा हब" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://rp8877840-ai.github.io/safalta-pariksha-hub/" />
+
+  <!-- Open Graph / WhatsApp / Facebook शेयर प्रीव्यू -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="hi_IN" />
+  <meta property="og:site_name" content="सफलता परीक्षा हब" />
+  <meta property="og:title" content="सफलता परीक्षा हब — CGPSC एवं सभी प्रतियोगी परीक्षाएं" />
+  <meta property="og:description" content="फ्री मॉक टेस्ट, PPT-स्टाइल हिंदी नोट्स, कमज़ोर टॉपिक डायरी और सिलेबस ट्रैकर — एक ही मंच पर स्मार्ट तैयारी।" />
+  <meta property="og:url" content="https://rp8877840-ai.github.io/safalta-pariksha-hub/" />
+  <meta property="og:image" content="https://rp8877840-ai.github.io/safalta-pariksha-hub/icons/icon-512.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="सफलता परीक्षा हब — CGPSC एवं सभी प्रतियोगी परीक्षाएं" />
+  <meta name="twitter:description" content="CGPSC, व्यापम, SSC, रेलवे, UPSC, TET के लिए फ्री मॉक टेस्ट और हिंदी अध्ययन नोट्स।" />
+  <meta name="twitter:image" content="https://rp8877840-ai.github.io/safalta-pariksha-hub/icons/icon-512.png" />
+
+  <!-- PWA (मोबाइल ऐप इंस्टॉल एवं आइकन) -->
+  <meta name="theme-color" content="#0b1e3d" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="सफलता हब" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+
+  <!-- Structured Data (Google Search Rich Results) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "सफलता परीक्षा हब",
+      "alternateName": "Safalta Pariksha Hub",
+      "url": "https://rp8877840-ai.github.io/safalta-pariksha-hub/",
+      "inLanguage": "hi",
+      "description": "CGPSC, व्यापम, SSC, रेलवे, UPSC, TET और पुलिस परीक्षाओं की तैयारी के लिए फ्री हिंदी मॉक टेस्ट, PPT नोट्स, रिवीज़न डायरी और सिलेबस ट्रैकर।",
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "सफलता परीक्षा हब",
+        "founder": {
+          "@type": "Person",
+          "name": "पोखराज पटेल"
+        }
+      }
+    }
+  </script>
+
+  <!-- Firebase साइट-व्यापी कॉन्फ़िगरेशन (वैकल्पिक — firebase-config.js में सेट करें) -->
+  <script src="./firebase-config.js"></script>
+
   <!-- Google Font: Noto Sans Devanagari -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -180,6 +236,10 @@
           <span id="cloud-status-label">लोकल मोड — लॉगिन करें</span>
         </button>
 
+        <button id="install-pwa-btn" onclick="triggerPwaInstall()" class="hidden px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] sm:text-xs font-bold shadow-sm transition shrink-0 items-center gap-1" title="ऐप के रूप में इंस्टॉल करें">
+          <span>📲</span><span class="hidden sm:inline">ऐप इंस्टॉल</span>
+        </button>
+
         <button id="auth-header-btn" onclick="openAuthModal()" class="px-3.5 py-2 rounded-xl bg-saffron-500 hover:bg-saffron-600 text-white text-xs sm:text-sm font-bold shadow-sm transition shrink-0">
           लॉगिन / प्रोफ़ाइल
         </button>
@@ -340,14 +400,46 @@
         </div>
       </div>
 
+      <!-- आज का त्वरित प्रश्न (Daily Practice Quiz) -->
+      <div class="bg-gradient-to-br from-orange-50 via-white to-blue-50 rounded-2xl p-5 border border-orange-200/80 shadow-sm space-y-3" id="daily-quiz-card">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-saffron-500 text-white">⚡ आज का त्वरित प्रश्न</span>
+            <h2 class="text-base font-extrabold text-navy-900 mt-1.5">1 मिनट का दैनिक अभ्यास</h2>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="daily-quiz-tag" class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-blue-100 text-navy-900">CGPSC</span>
+            <button onclick="nextDailyQuiz()" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 hover:bg-slate-50 text-[11px] font-bold text-slate-700">अगला प्रश्न ↻</button>
+          </div>
+        </div>
+        <p id="daily-quiz-q" class="text-sm sm:text-base font-bold text-slate-900 leading-relaxed">लोड हो रहा है...</p>
+        <div id="daily-quiz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+        <div id="daily-quiz-feedback" class="hidden text-xs rounded-xl p-3 border leading-relaxed"></div>
+      </div>
+
       <!-- दैनिक करंट अफेयर्स हाइलाइट्स -->
       <div class="space-y-3">
         <div class="flex items-center justify-between">
-          <h2 class="text-lg font-extrabold text-navy-900">दैनिक करंट अफेयर्स हाइलाइट्स</h2>
-          <span class="text-xs font-bold text-saffron-600 bg-saffron-50 border border-orange-200 px-2.5 py-1 rounded-full">उदाहरण संग्रह</span>
+          <h2 class="text-lg font-extrabold text-navy-900">महत्वपूर्ण परीक्षा तथ्य एवं करंट अफेयर्स</h2>
+          <span class="text-xs font-bold text-saffron-600 bg-saffron-50 border border-orange-200 px-2.5 py-1 rounded-full">त्वरित रिवीज़न</span>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4" id="current-affairs-strip">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="current-affairs-strip">
           <!-- JS से लोड होगा -->
+        </div>
+      </div>
+
+      <!-- PWA मोबाइल ऐप इंस्टॉल बैनर -->
+      <div id="pwa-install-banner" class="hidden bg-gradient-to-r from-navy-900 to-royal-700 text-white rounded-2xl p-4 sm:p-5 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <img src="./icons/icon-192.png" alt="सफलता परीक्षा हब ऐप आइकन" class="w-12 h-12 rounded-xl shadow shrink-0">
+          <div>
+            <div class="text-sm font-extrabold">सफलता परीक्षा हब को ऐप की तरह इंस्टॉल करें</div>
+            <div class="text-xs text-blue-100">ऑफ़लाइन नोट्स, तेज़ खुलना और होम स्क्रीन से तुरंत टेस्ट अभ्यास।</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button onclick="dismissInstallBanner()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold">बाद में</button>
+          <button onclick="triggerPwaInstall()" class="px-4 py-2 rounded-xl bg-saffron-500 hover:bg-saffron-600 text-white text-xs font-bold shadow">📲 इंस्टॉल करें</button>
         </div>
       </div>
     </section>
@@ -402,6 +494,18 @@
         <div id="mock-tests-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           <!-- JS से लोड होगा -->
         </div>
+
+        <!-- पिछला टेस्ट इतिहास एवं प्रदर्शन -->
+        <div id="test-history-panel" class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-extrabold text-navy-900">📊 आपका टेस्ट इतिहास एवं प्रदर्शन</h3>
+              <p class="text-xs text-slate-500">आपके पिछले मॉक टेस्ट स्कोर और सटीकता यहाँ सहेजी जाती है</p>
+            </div>
+            <button id="clear-history-btn" onclick="clearTestHistory()" class="hidden px-3 py-1.5 rounded-lg bg-rose-50 border border-rose-200 text-rose-700 text-[11px] font-bold">इतिहास साफ करें</button>
+          </div>
+          <div id="test-history-list" class="space-y-2"></div>
+        </div>
       </div>
 
       <!-- सक्रिय टेस्ट स्क्रीन -->
@@ -439,9 +543,14 @@
             <button onclick="clearCurrentAnswer()" class="px-3 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-bold hover:bg-slate-50">
               उत्तर हटाएँ
             </button>
-            <button id="runner-review-btn" onclick="toggleMarkForReview()" class="px-3 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-800 text-xs font-bold">
-              समीक्षा के लिए चिह्नित करें
-            </button>
+            <div class="flex flex-wrap items-center gap-2">
+              <button onclick="bookmarkCurrentRunnerQuestion()" class="px-3 py-2 rounded-xl border border-blue-200 bg-blue-50 text-royal-700 text-xs font-bold hover:bg-blue-100">
+                ⭐ डायरी में सहेजें
+              </button>
+              <button id="runner-review-btn" onclick="toggleMarkForReview()" class="px-3 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-800 text-xs font-bold">
+                समीक्षा के लिए चिह्नित करें
+              </button>
+            </div>
           </div>
         </div>
 
@@ -497,6 +606,7 @@
           <div class="flex flex-wrap justify-center gap-2.5 pt-2">
             <button onclick="exitToTestList()" class="px-4 py-2.5 rounded-xl bg-navy-900 text-white text-xs sm:text-sm font-bold">टेस्ट सूची पर लौटें</button>
             <button onclick="switchTab('diary')" class="px-4 py-2.5 rounded-xl bg-saffron-500 text-white text-xs sm:text-sm font-bold">गलत प्रश्न डायरी में देखें</button>
+            <button onclick="shareTestResult()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold">📤 परिणाम शेयर करें</button>
           </div>
         </div>
         <div id="result-review-container" class="space-y-3"></div>
@@ -571,7 +681,13 @@
           </div>
           <button type="submit" class="px-5 py-2.5 rounded-xl bg-royal-600 hover:bg-royal-700 text-white text-xs font-bold shadow-sm">प्रश्न सहेजें</button>
         </form>
-        <div id="admin-questions-list" class="space-y-2"></div>
+        <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-sm font-extrabold text-navy-900">सभी प्रश्न (<span id="admin-q-count">0</span>)</h3>
+            <select id="admin-q-filter" onchange="renderAdminLists()" class="px-3 py-1.5 rounded-xl border border-slate-300 bg-slate-50 text-xs font-bold"></select>
+          </div>
+          <div id="admin-questions-list" class="space-y-2 max-h-[520px] overflow-y-auto pr-1"></div>
+        </div>
       </div>
 
       <!-- (b) स्लाइड डेक प्रबंधन -->
@@ -648,19 +764,62 @@
         </div>
       </div>
 
-      <!-- (e) Firebase जोड़ने की हिंदी गाइड -->
-      <div id="admin-panel-firebase" class="admin-panel hidden">
+      <!-- (e) Firebase लाइव कनेक्टर व हिंदी गाइड -->
+      <div id="admin-panel-firebase" class="admin-panel hidden space-y-4">
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-extrabold text-navy-900">Firebase क्लाउड लॉगिन एवं क्रॉस-डिवाइस सिंक</h3>
+              <p class="text-xs text-slate-500">यहाँ से सीधे Firebase कॉन्फ़िगरेशन पेस्ट करके इस डिवाइस पर परीक्षण करें, या <code>firebase-config.js</code> फ़ाइल में जोड़कर सभी छात्रों के लिए चालू करें।</p>
+            </div>
+            <span id="fb-config-status-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold">
+              ● अभी लोकल मोड सक्रिय (Firebase नहीं जुड़ा)
+            </span>
+          </div>
+
+          <label class="block text-xs font-bold text-slate-700 pt-1">अपना <code>firebaseConfig</code> (JSON या JS Object) यहाँ पेस्ट करें:</label>
+          <textarea id="fb-config-json-input" rows="6" placeholder='{
+  "apiKey": "AIza...",
+  "authDomain": "your-project.firebaseapp.com",
+  "projectId": "your-project",
+  "storageBucket": "your-project.firebasestorage.app",
+  "messagingSenderId": "1234567890",
+  "appId": "1:1234567890:web:abcdef"
+}' class="w-full font-mono text-[11px] rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-royal-600"></textarea>
+
+          <div class="flex flex-wrap gap-2">
+            <button onclick="saveFirebaseOverrideConfig()" class="px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold">
+              🔗 Firebase कनेक्ट और सेव करें
+            </button>
+            <button id="fb-clear-config-btn" onclick="clearFirebaseOverrideConfig()" class="hidden px-4 py-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold">
+              लोकल मोड पर लौटें
+            </button>
+          </div>
+        </div>
+
         <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
-          <h3 class="text-base font-extrabold text-navy-900">अपने Firebase प्रोजेक्ट (cgpsc-safalta.web.app) से जोड़ने की विधि</h3>
-          <ol class="list-decimal list-inside space-y-2">
-            <li><strong>Firebase Console</strong> खोलें और अपना प्रोजेक्ट चुनें।</li>
-            <li><strong>Authentication → Sign-in method</strong> में जाकर <strong>Email/Password</strong> और <strong>Google</strong> साइन-इन चालू करें।</li>
-            <li><strong>Firestore Database</strong> बनाएं (Test mode या सुरक्षित Rules के साथ)।</li>
-            <li><strong>Project Settings → General</strong> से अपनी <code>firebaseConfig</code> कॉपी करें और इस फ़ाइल के नीचे दिए गए <code>CUSTOM_FIREBASE_CONFIG</code> ऑब्जेक्ट में पेस्ट करें।</li>
-            <li><strong>Authorized domains</strong> में <code>cgpsc-safalta.web.app</code> जोड़ें ताकि छात्र मोबाइल पर ऑनलाइन लॉगिन कर सकें।</li>
+          <h4 class="text-sm font-extrabold text-navy-900">स्टेप-बाय-स्टेप सेटअप गाइड</h4>
+          <ol class="list-decimal list-inside space-y-1.5">
+            <li><strong>Firebase Console</strong> (<a href="https://console.firebase.google.com/" target="_blank" rel="noopener" class="text-royal-600 underline">console.firebase.google.com</a>) खोलकर प्रोजेक्ट चुनें या नया बनाएँ।</li>
+            <li><strong>Authentication → Sign-in method</strong> में <strong>Email/Password</strong> और <strong>Google</strong> लॉगिन चालू करें।</li>
+            <li><strong>Authentication → Settings → Authorized domains</strong> में यह डोमेन जोड़ें: <code class="bg-slate-100 px-1.5 py-0.5 rounded font-bold text-navy-900">rp8877840-ai.github.io</code> (यदि Firebase Hosting उपयोग करें तो <code>cgpsc-safalta.web.app</code> भी)।</li>
+            <li><strong>Firestore Database</strong> बनाएँ और नीचे दिए गए सुरक्षित Rules लगाएँ।</li>
+            <li>सभी छात्रों के लिए साइट-व्यापी लॉगिन चालू करने हेतु GitHub की <code>firebase-config.js</code> फ़ाइल में <code>window.SAFALTA_FIREBASE_CONFIG</code> अपडेट करें।</li>
           </ol>
-          <p class="p-3 rounded-xl bg-blue-50 border border-blue-200 text-navy-900 font-semibold">
-            नोट: बिना लॉगिन किए या ऑफ़लाइन होने पर भी यह वेबसाइट आपके मोबाइल के <code>localStorage</code> में पूरी तरह सुचारु रूप से कार्य करती है।
+
+          <div class="space-y-1 pt-1">
+            <div class="text-xs font-bold text-navy-900">सुरक्षित Firestore Rules (कॉपी करें):</div>
+            <pre class="bg-slate-900 text-slate-100 rounded-xl p-3 text-[11px] overflow-x-auto leading-relaxed"><code>rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /artifacts/{appId}/users/{userId}/{document=**} {
+      allow read, write: if request.auth != null &amp;&amp; request.auth.uid == userId;
+    }
+  }
+}</code></pre>
+          </div>
+          <p class="p-3 rounded-xl bg-blue-50 border border-blue-200 text-navy-900 font-semibold text-xs">
+            नोट: बिना Firebase जोड़े भी वेबसाइट पूरी तरह ऑफ़लाइन (PWA) और <code>localStorage</code> में सुरक्षित रूप से काम करती है।
           </p>
         </div>
       </div>
@@ -710,15 +869,15 @@
 
   <!-- ===================== छात्र लॉगिन / रजिस्टर मोडल ===================== -->
   <div id="auth-modal" class="hidden fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-center justify-center p-4 no-print">
-    <div class="bg-white rounded-2xl w-full max-w-md p-5 sm:p-6 shadow-2xl space-y-4">
+    <div class="bg-white rounded-2xl w-full max-w-md p-5 sm:p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto">
       <div class="flex items-center justify-between">
-        <h3 id="auth-modal-title" class="text-lg font-extrabold text-navy-900">छात्र लॉगिन / रजिस्टर</h3>
+        <h3 id="auth-modal-title" class="text-lg font-extrabold text-navy-900">छात्र लॉगिन एवं क्लाउड सिंक</h3>
         <button onclick="closeAuthModal()" class="text-slate-400 hover:text-slate-700 font-bold text-lg">✕</button>
       </div>
 
       <!-- लॉगिन न होने पर फ़ॉर्म -->
       <div id="auth-logged-out-view" class="space-y-3">
-        <p class="text-xs text-slate-600">लॉगिन करने पर आपकी सिलेबस प्रगति, टेस्ट स्कोर और डायरी क्लाउड से सिंक रहती है।</p>
+        <p id="auth-firebase-mode-note" class="text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-2.5"></p>
         <input id="auth-email" type="email" placeholder="ईमेल पता" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm">
         <input id="auth-password" type="password" placeholder="पासवर्ड (कम से कम 6 अक्षर)" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm">
         <div class="grid grid-cols-2 gap-2">
@@ -728,27 +887,46 @@
         <button onclick="handleGoogleSignIn()" class="w-full py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 text-xs sm:text-sm font-bold flex items-center justify-center gap-2">
           <span>🔵</span> Google से लॉगिन करें
         </button>
-        <p id="auth-status-note" class="text-[11px] text-amber-700 bg-amber-50 border border-amber-200 rounded-xl p-2.5 hidden"></p>
+        <p id="auth-status-note" class="text-[11px] text-rose-700 bg-rose-50 border border-rose-200 rounded-xl p-2.5 hidden"></p>
+
+        <!-- बिना Firebase के त्वरित बैकअप / डिवाइस ट्रांसफर -->
+        <div class="pt-3 border-t border-slate-200 space-y-2">
+          <div class="text-xs font-extrabold text-navy-900">बिना लॉगिन डेटा ट्रांसफर / बैकअप</div>
+          <div class="grid grid-cols-2 gap-2">
+            <button onclick="exportBackupJSON()" class="py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold hover:bg-emerald-100">
+              ⬇️ बैकअप डाउनलोड
+            </button>
+            <label class="py-2 rounded-xl bg-blue-50 border border-blue-200 text-royal-700 text-[11px] font-bold text-center cursor-pointer hover:bg-blue-100">
+              ⬆️ बैकअप रीस्टोर
+              <input type="file" accept=".json" onchange="importBackupJSON(event)" class="hidden">
+            </label>
+          </div>
+          <button onclick="closeAuthModal(); switchTab('admin'); switchAdminSubtab('firebase');" class="w-full py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-bold">
+            ⚙️ Firebase क्लाउड सेटअप खोलें
+          </button>
+        </div>
       </div>
 
       <!-- लॉगिन होने पर प्रोफ़ाइल -->
       <div id="auth-logged-in-view" class="hidden space-y-3 text-center">
-        <div class="w-14 h-14 rounded-full bg-blue-100 text-navy-900 font-extrabold text-xl flex items-center justify-center mx-auto">छ</div>
+        <div id="profile-avatar" class="w-14 h-14 rounded-full bg-blue-100 text-navy-900 font-extrabold text-xl flex items-center justify-center mx-auto">छ</div>
         <div id="profile-email-display" class="text-sm font-bold text-slate-800">—</div>
         <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold">
           <span class="w-2 h-2 rounded-full bg-emerald-500"></span> क्लाउड से जुड़ा हुआ
         </div>
+        <div id="last-sync-display" class="text-[11px] font-medium text-slate-500">अंतिम सिंक: अभी तक नहीं</div>
         <div class="pt-2 flex flex-col gap-2">
-          <button onclick="syncUserToCloud()" class="w-full py-2.5 rounded-xl bg-royal-600 text-white text-xs font-bold">डेटा अभी सिंक करें</button>
+          <button onclick="syncUserToCloud(false)" class="w-full py-2.5 rounded-xl bg-royal-600 hover:bg-royal-700 text-white text-xs font-bold">⬆️ अभी क्लाउड पर सेव करें</button>
+          <button onclick="pullUserFromCloudManual()" class="w-full py-2.5 rounded-xl bg-blue-50 border border-blue-200 text-royal-700 text-xs font-bold">⬇️ क्लाउड से ताज़ा डेटा लाएँ</button>
           <button onclick="handleSignOut()" class="w-full py-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold">लॉगआउट करें</button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ===================== FIREBASE SDK (मॉड्यूल) + ऐप लॉजिक ===================== -->
+  <!-- ===================== FIREBASE SDK (मॉड्यूल) + क्लाउड सिंक इंजन ===================== -->
   <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { initializeApp, getApps, deleteApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
     import {
       getAuth,
       signInWithEmailAndPassword,
@@ -757,8 +935,7 @@
       signInWithPopup,
       signOut,
       onAuthStateChanged,
-      signInWithCustomToken,
-      signInAnonymously
+      signInWithCustomToken
     } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
     import {
       getFirestore,
@@ -767,19 +944,98 @@
       getDoc
     } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-    // कस्टम Firebase कॉन्फ़िगरेशन (उपयोगकर्ता अपने प्रोजेक्ट cgpsc-safalta.web.app के लिए यहाँ पेस्ट कर सकते हैं)
-    const CUSTOM_FIREBASE_CONFIG = null;
-
+    const OVERRIDE_KEY = 'safalta_firebase_config_override';
+    const LAST_SYNC_KEY = 'safalta_last_sync_at';
     const appId = typeof __app_id !== 'undefined' ? __app_id : 'cgpsc-safalta-hub';
+
     let firebaseApp = null;
     let auth = null;
     let db = null;
     let currentUser = null;
+    let activeConfigSource = 'none';
+    let syncTimer = null;
 
-    function initFirebaseIfAvailable() {
+    function getResolvedConfig() {
+      // 1. साइट-व्यापी कॉन्फ़िग (firebase-config.js)
+      if (window.SAFALTA_FIREBASE_CONFIG && window.SAFALTA_FIREBASE_CONFIG.apiKey) {
+        return { cfg: window.SAFALTA_FIREBASE_CONFIG, source: 'file' };
+      }
+      // 2. ब्राउज़र से जोड़ा गया लाइव ओवरराइड (एडमिन → Firebase टैब)
       try {
-        const cfg = CUSTOM_FIREBASE_CONFIG || (typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null);
-        if (!cfg || !cfg.apiKey) return;
+        const raw = localStorage.getItem(OVERRIDE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.apiKey) return { cfg: parsed, source: 'local' };
+        }
+      } catch (e) {}
+      // 3. वैकल्पिक ग्लोबल वेरिएबल
+      try {
+        if (typeof __firebase_config !== 'undefined') {
+          const parsed = JSON.parse(__firebase_config);
+          if (parsed && parsed.apiKey) return { cfg: parsed, source: 'env' };
+        }
+      } catch (e) {}
+      return { cfg: null, source: 'none' };
+    }
+
+    function updateFirebaseAdminStatusUI() {
+      const badge = document.getElementById('fb-config-status-badge');
+      const box = document.getElementById('fb-config-json-input');
+      const clearBtn = document.getElementById('fb-clear-config-btn');
+      const { cfg, source } = getResolvedConfig();
+
+      if (badge) {
+        if (source === 'file') {
+          badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold';
+          badge.textContent = `● साइट-व्यापी Firebase सक्रिय (${cfg.projectId || 'Connected'})`;
+        } else if (source === 'local') {
+          badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-royal-700 text-xs font-bold';
+          badge.textContent = `● इस डिवाइस पर Firebase सक्रिय (${cfg.projectId || 'Connected'})`;
+        } else if (source === 'env') {
+          badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold';
+          badge.textContent = '● Firebase क्लाउड सक्रिय';
+        } else {
+          badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold';
+          badge.textContent = '● अभी लोकल मोड सक्रिय (Firebase नहीं जुड़ा)';
+        }
+      }
+      if (box && !box.value && source === 'local' && cfg) {
+        box.value = JSON.stringify(cfg, null, 2);
+      }
+      if (clearBtn) {
+        clearBtn.classList.toggle('hidden', source !== 'local');
+      }
+    }
+
+    function setLastSyncDisplay(isoStr) {
+      const el = document.getElementById('last-sync-display');
+      if (!el) return;
+      if (!isoStr) {
+        el.textContent = 'अंतिम सिंक: अभी तक नहीं';
+        return;
+      }
+      const d = new Date(isoStr);
+      el.textContent = `अंतिम सिंक: ${d.toLocaleString('hi-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}`;
+    }
+
+    async function initFirebaseIfAvailable() {
+      const { cfg, source } = getResolvedConfig();
+      activeConfigSource = source;
+      updateFirebaseAdminStatusUI();
+      setLastSyncDisplay(localStorage.getItem(LAST_SYNC_KEY));
+
+      if (!cfg) {
+        updateAuthUI(null);
+        return;
+      }
+      try {
+        // पहले से कोई Firebase ऐप हो तो साफ री-इनिशियलाइज़ करें
+        const existing = getApps();
+        if (existing.length) {
+          for (const a of existing) {
+            try { await deleteApp(a); } catch (_) {}
+          }
+        }
         firebaseApp = initializeApp(cfg);
         auth = getAuth(firebaseApp);
         db = getFirestore(firebaseApp);
@@ -788,40 +1044,67 @@
           currentUser = user;
           updateAuthUI(user);
           if (user && !user.isAnonymous) {
-            await pullUserFromCloud(user.uid);
+            await pullUserFromCloud(user.uid, true);
           }
         });
 
         if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
           signInWithCustomToken(auth, __initial_auth_token).catch(() => {});
-        } else {
-          signInAnonymously(auth).catch(() => {});
         }
       } catch (err) {
-        console.warn('लोकल मोड सक्रिय:', err);
+        console.warn('लोकल मोड सक्रिय (Firebase त्रुटि):', err);
+        firebaseApp = null; auth = null; db = null;
+        updateAuthUI(null);
       }
     }
 
     function updateAuthUI(user) {
-      const isRealUser = user && !user.isAnonymous;
+      const isRealUser = Boolean(user && !user.isAnonymous);
       const dot = document.getElementById('cloud-dot');
       const label = document.getElementById('cloud-status-label');
       const outView = document.getElementById('auth-logged-out-view');
       const inView = document.getElementById('auth-logged-in-view');
       const emailDisplay = document.getElementById('profile-email-display');
+      const avatar = document.getElementById('profile-avatar');
+      const modeNote = document.getElementById('auth-firebase-mode-note');
 
       if (isRealUser) {
         dot.className = 'w-2 h-2 rounded-full bg-emerald-500';
         label.textContent = 'क्लाउड से जुड़ा';
         outView.classList.add('hidden');
         inView.classList.remove('hidden');
-        emailDisplay.textContent = user.email || user.displayName || 'पंजीकृत छात्र';
+        const labelTxt = user.displayName || user.email || 'पंजीकृत छात्र';
+        emailDisplay.textContent = user.email || labelTxt;
+        if (avatar) avatar.textContent = labelTxt.charAt(0).toUpperCase();
+        setLastSyncDisplay(localStorage.getItem(LAST_SYNC_KEY));
       } else {
-        dot.className = 'w-2 h-2 rounded-full bg-amber-500';
-        label.textContent = 'लोकल मोड — लॉगिन करें';
+        dot.className = auth ? 'w-2 h-2 rounded-full bg-blue-500' : 'w-2 h-2 rounded-full bg-amber-500';
+        label.textContent = auth ? 'लॉगिन करें (क्लाउड तैयार)' : 'लोकल मोड — लॉगिन / बैकअप';
         outView.classList.remove('hidden');
         inView.classList.add('hidden');
       }
+      if (modeNote) {
+        if (auth) {
+          modeNote.className = 'text-[11px] text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-xl p-2.5';
+          modeNote.textContent = 'Firebase क्लाउड तैयार है! लॉगिन करके अपनी प्रगति सभी मोबाइल पर ऑटो-सिंक करें।';
+        } else {
+          modeNote.className = 'text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-2.5';
+          modeNote.innerHTML = 'अभी <strong>लोकल मोड</strong> सक्रिय है। नीचे से JSON बैकअप द्वारा डेटा दूसरे मोबाइल पर ट्रांसफर करें, या <strong>एडमिन → Firebase</strong> में अपनी कुंजियाँ जोड़कर क्लाउड लॉगिन चालू करें।';
+        }
+      }
+    }
+
+    function friendlyAuthError(err) {
+      const code = err?.code || '';
+      if (code === 'auth/invalid-credential' || code === 'auth/wrong-password' || code === 'auth/user-not-found') {
+        return 'ईमेल या पासवर्ड गलत है। कृपया दोबारा जांचें।';
+      }
+      if (code === 'auth/email-already-in-use') return 'यह ईमेल पहले से पंजीकृत है — कृपया लॉगिन करें।';
+      if (code === 'auth/weak-password') return 'पासवर्ड कम से कम 6 अक्षर का होना चाहिए।';
+      if (code === 'auth/invalid-email') return 'कृपया मान्य ईमेल पता दर्ज करें।';
+      if (code === 'auth/unauthorized-domain') return 'यह डोमेन Firebase Authorized domains में जुड़ा नहीं है (rp8877840-ai.github.io जोड़ें)।';
+      if (code === 'auth/popup-closed-by-user') return 'Google लॉगिन विंडो बंद कर दी गई।';
+      return 'प्रक्रिया पूरी नहीं हो सकी: ' + (err?.message || 'कृपया इंटरनेट व Firebase सेटिंग जांचें।');
     }
 
     window.handleEmailLogin = async function() {
@@ -829,16 +1112,22 @@
       const pass = document.getElementById('auth-password').value;
       const note = document.getElementById('auth-status-note');
       if (!auth) {
-        note.textContent = 'Firebase कॉन्फ़िगरेशन अभी लोकल मोड में है। एडमिन → Firebase गाइड देखें।';
+        note.textContent = 'Firebase कॉन्फ़िगरेशन अभी लोकल मोड में है। एडमिन → Firebase टैब से अपनी कुंजियाँ जोड़ें।';
         note.classList.remove('hidden');
         return;
       }
+      if (!email || !pass) {
+        note.textContent = 'कृपया ईमेल और पासवर्ड दोनों दर्ज करें।';
+        note.classList.remove('hidden');
+        return;
+      }
+      note.classList.add('hidden');
       try {
         await signInWithEmailAndPassword(auth, email, pass);
         window.showToast('सफलतापूर्वक लॉगिन हो गया!', 'success');
         window.closeAuthModal();
       } catch (e) {
-        note.textContent = 'लॉगिन त्रुटि: कृपया सही ईमेल व पासवर्ड जांचें।';
+        note.textContent = friendlyAuthError(e);
         note.classList.remove('hidden');
       }
     };
@@ -848,16 +1137,22 @@
       const pass = document.getElementById('auth-password').value;
       const note = document.getElementById('auth-status-note');
       if (!auth) {
-        note.textContent = 'Firebase कॉन्फ़िगरेशन अभी लोकल मोड में है। एडमिन → Firebase गाइड देखें।';
+        note.textContent = 'Firebase कॉन्फ़िगरेशन अभी लोकल मोड में है। एडमिन → Firebase टैब से अपनी कुंजियाँ जोड़ें।';
         note.classList.remove('hidden');
         return;
       }
+      if (!email || pass.length < 6) {
+        note.textContent = 'कृपया सही ईमेल और कम से कम 6 अक्षर का पासवर्ड दें।';
+        note.classList.remove('hidden');
+        return;
+      }
+      note.classList.add('hidden');
       try {
         await createUserWithEmailAndPassword(auth, email, pass);
         window.showToast('नया खाता सफलतापूर्वक बन गया!', 'success');
         window.closeAuthModal();
       } catch (e) {
-        note.textContent = 'खाता बनाने में समस्या: कम से कम 6 अक्षर का पासवर्ड दें।';
+        note.textContent = friendlyAuthError(e);
         note.classList.remove('hidden');
       }
     };
@@ -865,17 +1160,18 @@
     window.handleGoogleSignIn = async function() {
       const note = document.getElementById('auth-status-note');
       if (!auth) {
-        note.textContent = 'Google लॉगिन के लिए Firebase प्रोजेक्ट जोड़ें (एडमिन → Firebase गाइड)।';
+        note.textContent = 'Google लॉगिन के लिए एडमिन → Firebase टैब में प्रोजेक्ट कॉन्फ़िग जोड़ें।';
         note.classList.remove('hidden');
         return;
       }
+      note.classList.add('hidden');
       try {
         const provider = new GoogleAuthProvider();
         await signInWithPopup(auth, provider);
         window.showToast('Google लॉगिन सफल!', 'success');
         window.closeAuthModal();
       } catch (e) {
-        note.textContent = 'Google लॉगिन पूरा नहीं हो सका।';
+        note.textContent = friendlyAuthError(e);
         note.classList.remove('hidden');
       }
     };
@@ -886,33 +1182,106 @@
       window.closeAuthModal();
     };
 
-    window.syncUserToCloud = async function() {
-      if (!db || !currentUser || currentUser.isAnonymous) return;
-      try {
-        const ref = doc(db, 'artifacts', appId, 'users', currentUser.uid, 'progress', 'main');
-        const payload = window.getAppStorageSnapshot();
-        await setDoc(ref, { ...payload, updatedAt: new Date().toISOString() }, { merge: true });
-        window.showToast('डेटा क्लाउड पर सिंक हो गया!', 'success');
-      } catch (e) {
-        console.warn('Cloud sync error', e);
+    window.syncUserToCloud = async function(silent = true) {
+      if (!db || !currentUser || currentUser.isAnonymous) {
+        if (!silent) window.showToast('सिंक करने के लिए पहले लॉगिन करें।', 'warn');
+        return;
+      }
+      clearTimeout(syncTimer);
+      const runPush = async () => {
+        try {
+          const ref = doc(db, 'artifacts', appId, 'users', currentUser.uid, 'progress', 'main');
+          const nowIso = new Date().toISOString();
+          const payload = window.getAppStorageSnapshot();
+          await setDoc(ref, { ...payload, updatedAt: nowIso }, { merge: true });
+          localStorage.setItem(LAST_SYNC_KEY, nowIso);
+          setLastSyncDisplay(nowIso);
+          if (!silent) window.showToast('डेटा क्लाउड पर सुरक्षित सिंक हो गया!', 'success');
+        } catch (e) {
+          console.warn('Cloud sync error', e);
+          if (!silent) window.showToast('सिंक त्रुटि: Firestore नियम व इंटरनेट जांचें।', 'error');
+        }
+      };
+      if (silent) {
+        syncTimer = setTimeout(runPush, 1200);
+      } else {
+        await runPush();
       }
     };
 
-    async function pullUserFromCloud(uid) {
+    async function pullUserFromCloud(uid, silent = false) {
       if (!db) return;
       try {
         const ref = doc(db, 'artifacts', appId, 'users', uid, 'progress', 'main');
         const snap = await getDoc(ref);
         if (snap.exists()) {
-          window.applyAppStorageSnapshot(snap.data());
+          const remote = snap.data();
+          window.applyAppStorageSnapshot(remote);
+          if (remote.updatedAt) {
+            localStorage.setItem(LAST_SYNC_KEY, remote.updatedAt);
+            setLastSyncDisplay(remote.updatedAt);
+          }
           window.refreshAllViews();
+          if (!silent) window.showToast('क्लाउड से ताज़ा डेटा आ गया!', 'success');
+        } else if (!silent) {
+          window.showToast('क्लाउड पर अभी कोई सेव किया हुआ डेटा नहीं मिला।', 'info');
         }
       } catch (e) {
         console.warn('Cloud pull error', e);
+        if (!silent) window.showToast('क्लाउड से डेटा लाने में समस्या हुई।', 'error');
       }
     }
 
-    initFirebaseIfAvailable();
+    window.pullUserFromCloudManual = async function() {
+      if (!db || !currentUser || currentUser.isAnonymous) {
+        window.showToast('पहले लॉगिन करें।', 'warn');
+        return;
+      }
+      await pullUserFromCloud(currentUser.uid, false);
+    };
+
+    // एडमिन UI से Firebase कॉन्फ़िग जोड़ना / हटाना
+    window.saveFirebaseOverrideConfig = async function() {
+      const box = document.getElementById('fb-config-json-input');
+      const raw = (box?.value || '').trim();
+      if (!raw) {
+        window.showToast('कृपया पहले firebaseConfig JSON पेस्ट करें।', 'warn');
+        return;
+      }
+      try {
+        // JS ऑब्जेक्ट या JSON दोनों को लचीले ढंग से पढ़ें
+        let cleaned = raw
+          .replace(/^.*const\s+firebaseConfig\s*=\s*/s, '')
+          .replace(/;\s*$/, '')
+          .replace(/([{,]\s*)([a-zA-Z0-9_]+)\s*:/g, '$1"$2":')
+          .replace(/'/g, '"')
+          .replace(/,\s*}/g, '}');
+        const parsed = JSON.parse(cleaned);
+        if (!parsed.apiKey || !parsed.projectId) {
+          window.showToast('कॉन्फ़िग में apiKey और projectId ज़रूरी हैं!', 'error');
+          return;
+        }
+        localStorage.setItem(OVERRIDE_KEY, JSON.stringify(parsed));
+        await initFirebaseIfAvailable();
+        window.showToast('Firebase सफलतापूर्वक जुड़ गया! अब लॉगिन करें।', 'success');
+      } catch (e) {
+        window.showToast('अमान्य JSON फ़ॉर्मैट — कृपया सही firebaseConfig पेस्ट करें।', 'error');
+      }
+    };
+
+    window.clearFirebaseOverrideConfig = async function() {
+      localStorage.removeItem(OVERRIDE_KEY);
+      const box = document.getElementById('fb-config-json-input');
+      if (box) box.value = '';
+      firebaseApp = null; auth = null; db = null; currentUser = null;
+      await initFirebaseIfAvailable();
+      window.showToast('लोकल ओवरराइड हटा दिया गया — अब लोकल मोड सक्रिय है।', 'info');
+    };
+
+    window.addEventListener('DOMContentLoaded', () => {
+      updateFirebaseAdminStatusUI();
+      initFirebaseIfAvailable();
+    });
   </script>
 
   <!-- ===================== मुख्य एप्लिकेशन स्क्रिप्ट ===================== -->
@@ -949,17 +1318,29 @@
         { id: 'sy1', exam: 'CGPSC', subject: 'छत्तीसगढ़ सामान्य ज्ञान', title: 'छत्तीसगढ़ की जनजातियाँ, लोक कला एवं पर्व', done: true },
         { id: 'sy2', exam: 'CGPSC', subject: 'छत्तीसगढ़ भूगोल', title: 'नदियाँ, जलप्रपात एवं राष्ट्रीय उद्यान', done: false },
         { id: 'sy3', exam: 'CGPSC', subject: 'भारतीय राजव्यवस्था', title: 'मूल अधिकार, नीति निर्देशक तत्व व पंचायती राज', done: false },
+        { id: 'sy10', exam: 'CGPSC', subject: 'छत्तीसगढ़ इतिहास', title: 'कलचुरी, मराठा शासन एवं स्वतंत्रता संग्राम', done: false },
         { id: 'sy4', exam: 'व्यापम', subject: 'हिंदी व्याकरण', title: 'संधि, समास, उपसर्ग, प्रत्यय एवं विलोम शब्द', done: true },
         { id: 'sy5', exam: 'व्यापम', subject: 'कंप्यूटर ज्ञान', title: 'इंटरनेट, MS Office एवं साइबर सुरक्षा', done: false },
+        { id: 'sy11', exam: 'व्यापम', subject: 'छत्तीसगढ़ पंचायती राज', title: 'ग्राम सभा, जनपद व जिला पंचायत संरचना', done: false },
         { id: 'sy6', exam: 'SSC/रेलवे', subject: 'सामान्य विज्ञान', title: 'भौतिकी, रसायन एवं मानव शरीर तंत्र', done: false },
+        { id: 'sy12', exam: 'SSC/रेलवे', subject: 'प्राचीन व मध्यकालीन इतिहास', title: 'सिंधु घाटी, मौर्य, गुप्त व मुगल काल', done: false },
+        { id: 'sy13', exam: 'SSC/रेलवे', subject: 'गणित व तर्कशक्ति', title: 'प्रतिशत, लाभ-हानि, अनुपात एवं शृंखला', done: false },
         { id: 'sy7', exam: 'UPSC', subject: 'आधुनिक भारत', title: '1857 का विद्रोह एवं राष्ट्रीय स्वतंत्रता आंदोलन', done: false },
+        { id: 'sy14', exam: 'UPSC', subject: 'भारतीय अर्थव्यवस्था', title: 'बजट, GST, मौद्रिक नीति एवं पंचवर्षीय योजनाएँ', done: false },
+        { id: 'sy15', exam: 'UPSC', subject: 'भारत का भूगोल', title: 'प्रायद्वीपीय पठार, मानसून, नदियाँ एवं कर्क रेखा', done: false },
         { id: 'sy8', exam: 'TET', subject: 'बाल विकास (CDP)', title: 'पियाजे, वायगोत्स्की एवं कोहलबर्ग के सिद्धांत', done: false },
-        { id: 'sy9', exam: 'पुलिस/वन', subject: 'तर्कशक्ति एवं गणित', title: 'प्रतिशत, लाभ-हानि, औसत एवं कोडिंग-डिकोडिंग', done: false }
+        { id: 'sy16', exam: 'TET', subject: 'शिक्षा नीति व अधिनियम', title: 'RTE 2009 एवं NEP 2020 (5+3+3+4 संरचना)', done: false },
+        { id: 'sy9', exam: 'पुलिस/वन', subject: 'तर्कशक्ति एवं गणित', title: 'प्रतिशत, लाभ-हानि, औसत एवं कोडिंग-डिकोडिंग', done: false },
+        { id: 'sy17', exam: 'पुलिस/वन', subject: 'पर्यावरण व वन्यजीव', title: 'राष्ट्रीय उद्यान, अभयारण्य एवं प्रोजेक्ट टाइगर', done: false },
+        { id: 'sy18', exam: 'पुलिस/वन', subject: 'सामान्य विधि व संविधान', title: 'आपातकाल, मूल अधिकार एवं प्रमुख दिवस', done: false }
       ],
       currentAffairs: [
-        { id: 'ca1', tag: 'छत्तीसगढ़', title: 'राज्य में डिजिटल शिक्षा व प्रतियोगी तैयारी को बढ़ावा', desc: 'छात्रों के लिए ऑनलाइन मॉक टेस्ट और ई-पुस्तकालय की सुविधा का विस्तार।' },
-        { id: 'ca2', tag: 'राष्ट्रीय', title: 'भारतीय अर्थव्यवस्था में डिजिटल भुगतान का नया कीर्तिमान', desc: 'UPI लेनदेन में ग्रामीण व अर्ध-शहरी क्षेत्रों की भागीदारी में निरंतर वृद्धि।' },
-        { id: 'ca3', tag: 'विज्ञान एवं पर्यावरण', title: 'नवीकरणीय ऊर्जा व सौर मिशन के नए लक्ष्य', desc: 'कार्बन उत्सर्जन कम करने हेतु सौर व पवन ऊर्जा परियोजनाओं को प्राथमिकता।' }
+        { id: 'ca1', tag: 'छत्तीसगढ़', title: 'राज्य में डिजिटल शिक्षा व प्रतियोगी तैयारी को बढ़ावा', desc: 'छात्रों के लिए ऑनलाइन मॉक टेस्ट, डिजिटल नोट्स और ई-पुस्तकालय सुविधाओं का तेज़ विस्तार।' },
+        { id: 'ca2', tag: 'राष्ट्रीय', title: 'डिजिटल भुगतान (UPI) का ग्रामीण क्षेत्रों में विस्तार', desc: 'UPI लेनदेन में ग्रामीण व अर्ध-शहरी क्षेत्रों की भागीदारी से वित्तीय समावेशन मजबूत हुआ।' },
+        { id: 'ca3', tag: 'पर्यावरण', title: 'नवीकरणीय ऊर्जा व राष्ट्रीय सौर मिशन', desc: 'कार्बन उत्सर्जन घटाने के लिए सौर व पवन ऊर्जा क्षमता बढ़ाने पर विशेष ज़ोर।' },
+        { id: 'ca4', tag: 'शिक्षा (TET)', title: 'NEP 2020: 5+3+3+4 शैक्षणिक ढाँचा', desc: 'मातृभाषा में प्राथमिक शिक्षा, कौशल विकास और बुनियादी साक्षरता (FLN) को प्राथमिकता।' },
+        { id: 'ca5', tag: 'छत्तीसगढ़ भूगोल', title: 'प्रमुख राष्ट्रीय उद्यान: इंद्रावती, कांगेर घाटी, गुरु घासीदास', desc: 'राज्य के 3 प्रमुख राष्ट्रीय उद्यान CGPSC व वन रक्षक परीक्षा में बार-बार पूछे जाते हैं।' },
+        { id: 'ca6', tag: 'संविधान', title: '42वाँ संशोधन (1976) — “लघु संविधान”', desc: 'पंथनिरपेक्ष, समाजवादी, अखंडता शब्द एवं 10 मूल कर्तव्य (अनुच्छेद 51A) इसी संशोधन से जुड़े।' }
       ],
       slideDecks: [
         {
@@ -985,6 +1366,16 @@
                 'चित्रकोट जलप्रपात (भारत का नियाग्रा) इंद्रावती नदी पर स्थित है।'
               ],
               tip: 'परीक्षा टिप: छत्तीसगढ़ का सबसे बड़ा अपवाह तंत्र महानदी अपवाह तंत्र (लगभग 56%) है।'
+            },
+            {
+              heading: 'स्लाइड 3: राष्ट्रीय उद्यान एवं प्रमुख पर्वत शिखर',
+              points: [
+                'इंद्रावती राष्ट्रीय उद्यान (बीजापुर) — वन भैंसा व बाघ संरक्षण हेतु प्रसिद्ध।',
+                'कांगेर घाटी राष्ट्रीय उद्यान (बस्तर) — कुटुमसर गुफाएँ एवं तीरथगढ़ जलप्रपात।',
+                'गुरु घासीदास राष्ट्रीय उद्यान (कोरिया / मनेन्द्रगढ़) — क्षेत्रफल में सबसे बड़ा।',
+                'गौरलाटा शिखर (1225 मी., बलरामपुर) छत्तीसगढ़ की सबसे ऊँची चोटी है।'
+              ],
+              tip: 'परीक्षा टिप: कर्क रेखा छत्तीसगढ़ के 4 उत्तरी जिलों से होकर गुजरती है।'
             }
           ]
         },
@@ -1011,6 +1402,15 @@
                 'अनुच्छेद 40: ग्राम पंचायतों का गठन (नीति निर्देशक तत्व)।'
               ],
               tip: 'परीक्षा टिप: 24 अप्रैल को प्रतिवर्ष राष्ट्रीय पंचायती राज दिवस मनाया जाता है।'
+            },
+            {
+              heading: 'स्लाइड 3: राष्ट्रपति, संसद एवं आपातकाल',
+              points: [
+                'अनुच्छेद 52: भारत का राष्ट्रपति। अनुच्छेद 61: महाभियोग की प्रक्रिया।',
+                'अनुच्छेद 352: राष्ट्रीय आपातकाल | अनुच्छेद 356: राष्ट्रपति शासन | अनुच्छेद 360: वित्तीय आपातकाल।',
+                '42वाँ संशोधन (1976): मौलिक कर्तव्य (भाग 4A, अनुच्छेद 51A) जोड़े गए।'
+              ],
+              tip: 'परीक्षा टिप: भारत में अभी तक वित्तीय आपातकाल (अनुच्छेद 360) कभी नहीं लगा है।'
             }
           ]
         },
@@ -1024,39 +1424,195 @@
               points: [
                 'संस्थापक: कलिंगराज (राजधानी तुममाण)।',
                 'रत्नदेव प्रथम ने 1050 ई. में रतनपुर नगर की स्थापना कर उसे राजधानी बनाया।',
-                'महारमाया मंदिर (रतनपुर) का निर्माण रत्नदेव प्रथम ने करवाया।'
+                'महामाया मंदिर (रतनपुर) का निर्माण रत्नदेव प्रथम ने करवाया।'
               ],
               tip: 'परीक्षा टिप: छत्तीसगढ़ में सर्वाधिक समय तक शासन करने वाला राजवंश कलचुरी वंश था।'
+            },
+            {
+              heading: 'स्लाइड 2: प्रमुख ऐतिहासिक तथ्य एवं राज्य निर्माण',
+              points: [
+                'भोरमदेव मंदिर (कबीरधाम) को “छत्तीसगढ़ का खजुराहो” कहा जाता है।',
+                '1 नवंबर 2000 को मध्य प्रदेश पुनर्गठन अधिनियम से 26वें राज्य के रूप में स्थापना।',
+                'प्रथम मुख्यमंत्री: अजीत जोगी | प्रथम राज्यपाल: दिनेश नंदन सहाय।'
+              ],
+              tip: 'परीक्षा टिप: छत्तीसगढ़ का राजकीय पशु वन भैंसा और राजकीय पक्षी पहाड़ी मैना है।'
+            }
+          ]
+        },
+        {
+          id: 'deck-hindi',
+          exam: 'व्यापम',
+          title: 'हिंदी व्याकरण त्वरित रिवीज़न',
+          slides: [
+            {
+              heading: 'स्लाइड 1: संधि के प्रमुख प्रकार',
+              points: [
+                'स्वर संधि (5 भेद): दीर्घ, गुण, वृद्धि, यण, अयादि (उदा: विद्या + अर्थी = विद्यार्थी)।',
+                'व्यंजन संधि: व्यंजन के बाद स्वर या व्यंजन आने पर विकार (उदा: जगत् + ईश = जगदीश)।',
+                'विसर्ग संधि: विसर्ग (:) के बाद मेल से विकार (उदा: निः + बल = निर्बल)।'
+              ],
+              tip: 'परीक्षा टिप: अ/आ + इ/ई = ए (गुण संधि) और अ/आ + ए/ऐ = ऐ (वृद्धि संधि)।'
+            },
+            {
+              heading: 'स्लाइड 2: समास के 6 भेद (पहचान ट्रिक)',
+              points: [
+                'अव्ययीभाव: प्रथम पद अव्यय (प्रतिदिन, यथाशक्ति)।',
+                'तत्पुरुष: कारक चिह्न का लोप (राजपुत्र — राजा का पुत्र)।',
+                'कर्मधारय: विशेषण-विशेष्य संबंध (नीलकमल)। द्विगु: प्रथम पद संख्यावाचक (चौराहा)।',
+                'द्वंद्व: दोनों पद प्रधान (माता-पिता)। बहुव्रीहि: तीसरा अर्थ प्रधान (पीताम्बर, लंबोदर)।'
+              ],
+              tip: 'परीक्षा टिप: प्रश्न में दोनों पद समान हों तो द्वंद्व और अन्य अर्थ निकले तो बहुव्रीहि समास चुनें।'
+            }
+          ]
+        },
+        {
+          id: 'deck-computer',
+          exam: 'व्यापम',
+          title: 'कंप्यूटर ज्ञान एवं साइबर सुरक्षा',
+          slides: [
+            {
+              heading: 'स्लाइड 1: मेमोरी एवं CPU के भाग',
+              points: [
+                'RAM (Random Access Memory): अस्थायी (वोलाटाइल) मेमोरी।',
+                'ROM (Read Only Memory): स्थायी (नॉन-वोलाटाइल) मेमोरी।',
+                'CPU के मुख्य भाग: ALU (अंकगणितीय/तार्किक गणना), CU (नियंत्रण इकाई), Registers।'
+              ],
+              tip: 'परीक्षा टिप: 1 Byte = 8 Bits, 1 KB = 1024 Bytes, 1 MB = 1024 KB।'
+            },
+            {
+              heading: 'स्लाइड 2: महत्वपूर्ण शॉर्टकट कीज़ व नेटवर्क',
+              points: [
+                'Ctrl + C (Copy), Ctrl + V (Paste), Ctrl + Z (Undo), Ctrl + S (Save), Ctrl + P (Print)।',
+                'HTTP: HyperText Transfer Protocol | HTTPS: सुरक्षित एन्क्रिप्टेड प्रोटोकॉल।',
+                'फ़िशिंग (Phishing) व रैनसमवेयर से बचाव हेतु मजबूत पासवर्ड और 2FA का उपयोग करें।'
+              ],
+              tip: 'परीक्षा टिप: वेब एड्रेस (URL) में ताला (🔒) चिह्न HTTPS सुरक्षित कनेक्शन दर्शाता है।'
+            }
+          ]
+        },
+        {
+          id: 'deck-science',
+          exam: 'SSC/रेलवे',
+          title: 'सामान्य विज्ञान — महत्वपूर्ण तथ्य',
+          slides: [
+            {
+              heading: 'स्लाइड 1: विटामिन, रासायनिक नाम एवं कमी से रोग',
+              points: [
+                'विटामिन A (रेटिनॉल) — रतौंधी | विटामिन B1 (थायमिन) — बेरी-बेरी।',
+                'विटामिन C (एस्कॉर्बिक अम्ल) — स्कर्वी | विटामिन D (कैल्सिफेरॉल) — रिकेट्स।',
+                'विटामिन K (फिलोक्विनोन) — रक्त का थक्का न जमना।'
+              ],
+              tip: 'परीक्षा टिप: जल में घुलनशील विटामिन = B और C | वसा में घुलनशील = A, D, E, K।'
+            },
+            {
+              heading: 'स्लाइड 2: प्रमुख SI मात्रक व रासायनिक सूत्र',
+              points: [
+                'बल: न्यूटन | कार्य/ऊर्जा: जूल | विद्युत धारा: एम्पियर | दाब: पास्कल।',
+                'बेकिंग सोडा: NaHCO₃ | धोने का सोडा: Na₂CO₃·10H₂O | साधारण नमक: NaCl।',
+                'मानव शरीर की सबसे बड़ी ग्रंथि: यकृत (Liver) | मास्टर ग्रंथि: पीयूष ग्रंथि।'
+              ],
+              tip: 'परीक्षा टिप: निर्वात में प्रकाश की चाल 3×10⁸ मीटर/सेकंड होती है।'
+            }
+          ]
+        },
+        {
+          id: 'deck-tet',
+          exam: 'TET',
+          title: 'बाल विकास एवं शिक्षण शास्त्र (NEP 2020)',
+          slides: [
+            {
+              heading: 'स्लाइड 1: जीन पियाजे का संज्ञानात्मक विकास सिद्धांत',
+              points: [
+                'संवेदी-गामक अवस्था (0–2 वर्ष): इंद्रियों द्वारा सीखना।',
+                'पूर्व-संक्रियात्मक अवस्था (2–7 वर्ष): भाषा विकास व अहंकेंद्रवाद।',
+                'मूर्त-संक्रियात्मक अवस्था (7–11 वर्ष): तार्किक चिंतन की शुरुआत व संरक्षण।',
+                'अमूर्त-संक्रियात्मक अवस्था (11+ वर्ष): परिकल्पनात्मक व अमूर्त चिंतन।'
+              ],
+              tip: 'परीक्षा टिप: वायगोत्स्की ने सामाजिक अंतःक्रिया और ZPD (समीपस्थ विकास क्षेत्र) पर बल दिया।'
+            },
+            {
+              heading: 'स्लाइड 2: RTE 2009 एवं NEP 2020',
+              points: [
+                'RTE 2009 (1 अप्रैल 2010 से लागू): 6–14 वर्ष के बच्चों को निःशुल्क एवं अनिवार्य शिक्षा।',
+                'NEP 2020: 10+2 के स्थान पर 5+3+3+4 नया स्कूली शिक्षा ढाँचा।',
+                'समावेशी शिक्षा: सामान्य और विशेष आवश्यकता वाले बच्चों को एक साथ पढ़ाना।'
+              ],
+              tip: 'परीक्षा टिप: ई.एल. थॉर्नडाइक ने ‘प्रयास एवं त्रुटि’ सिद्धांत दिया।'
             }
           ]
         }
       ],
       questions: [
+        // CGPSC (12 प्रश्न)
         { id: 'q1', exam: 'CGPSC', subject: 'छत्तीसगढ़ जनजातियाँ', question: 'छत्तीसगढ़ में केंद्र सरकार द्वारा घोषित विशेष पिछड़ी जनजाति (PVTG) कौन-सी नहीं है?', options: ['अबूझमाड़िया', 'कमार', 'बैगा', 'हल्बा'], correct: 3, explanation: 'छत्तीसगढ़ में 5 केंद्र घोषित PVTGs हैं: बैगा, अबूझमाड़िया, कमार, बिरहोर और पहाड़ी कोरवा। हल्बा इसमें शामिल नहीं है।' },
         { id: 'q2', exam: 'CGPSC', subject: 'छत्तीसगढ़ भूगोल', question: 'महानदी का उद्गम स्थल किस जिले में स्थित है?', options: ['बस्तर', 'धमतरी', 'कांकेर', 'जशपुर'], correct: 1, explanation: 'महानदी का उद्गम धमतरी जिले के सिहावा पर्वत (फरसिया ग्राम) से होता है।' },
         { id: 'q3', exam: 'CGPSC', subject: 'छत्तीसगढ़ भूगोल', question: '‘चित्रकोट जलप्रपात’ किस नदी पर स्थित है?', options: ['महानदी', 'हसदेव', 'इंद्रावती', 'शिवनाथ'], correct: 2, explanation: 'चित्रकोट जलप्रपात बस्तर जिले में इंद्रावती नदी पर स्थित है और इसे भारत का नियाग्रा भी कहा जाता है।' },
         { id: 'q4', exam: 'CGPSC', subject: 'छत्तीसगढ़ इतिहास', question: 'रतनपुर में महामाया मंदिर का निर्माण किस कलचुरी शासक ने करवाया था?', options: ['कलिंगराज', 'रत्नदेव प्रथम', 'पृथ्वीदेव प्रथम', 'जाजल्लदेव प्रथम'], correct: 1, explanation: 'कलचुरी शासक रत्नदेव प्रथम ने रतनपुर को राजधानी बनाया और प्रसिद्ध महामाया मंदिर का निर्माण कराया।' },
         { id: 'q5', exam: 'CGPSC', subject: 'भारतीय राजव्यवस्था', question: 'भारतीय संविधान के किस अनुच्छेद को डॉ. भीमराव आंबेडकर ने ‘संविधान की आत्मा’ कहा?', options: ['अनुच्छेद 14', 'अनुच्छेद 19', 'अनुच्छेद 21', 'अनुच्छेद 32'], correct: 3, explanation: 'अनुच्छेद 32 (संवैधानिक उपचारों का अधिकार) को डॉ. आंबेडकर ने संविधान की आत्मा और हृदय कहा है।' },
+        { id: 'q18', exam: 'CGPSC', subject: 'छत्तीसगढ़ सामान्य ज्ञान', question: 'छत्तीसगढ़ राज्य की स्थापना किस तिथि को हुई थी?', options: ['1 नवंबर 2000', '9 नवंबर 2000', '15 नवंबर 2000', '2 अक्टूबर 2000'], correct: 0, explanation: 'छत्तीसगढ़ राज्य का गठन 1 नवंबर 2000 को मध्य प्रदेश पुनर्गठन अधिनियम के अंतर्गत हुआ।' },
+        { id: 'q19', exam: 'CGPSC', subject: 'छत्तीसगढ़ भूगोल', question: 'इंद्रावती राष्ट्रीय उद्यान छत्तीसगढ़ के किस जिले में स्थित है?', options: ['कोरिया', 'सरगुजा', 'बीजापुर', 'धमतरी'], correct: 2, explanation: 'इंद्रावती राष्ट्रीय उद्यान बीजापुर जिले में स्थित है और इसे बाघ अभयारण्य का दर्जा प्राप्त है।' },
+        { id: 'q20', exam: 'CGPSC', subject: 'छत्तीसगढ़ भूगोल', question: 'छत्तीसगढ़ की सबसे ऊँची चोटी ‘गौरलाटा’ (1225 मी.) किस जिले में स्थित है?', options: ['बलरामपुर', 'बस्तर', 'रायगढ़', 'जशपुर'], correct: 0, explanation: 'गौरलाटा शिखर बलरामपुर जिले के सामरी पाट क्षेत्र में स्थित है।' },
+        { id: 'q21', exam: 'CGPSC', subject: 'छत्तीसगढ़ कला व संस्कृति', question: 'पंडवानी लोक गायन की प्रसिद्ध कलाकार तीजन बाई को ‘पद्म विभूषण’ किस वर्ष प्रदान किया गया?', options: ['2003', '2012', '2019', '2022'], correct: 2, explanation: 'तीजन बाई को कला (पंडवानी) क्षेत्र में वर्ष 2019 में पद्म विभूषण से सम्मानित किया गया।' },
+        { id: 'q22', exam: 'CGPSC', subject: 'छत्तीसगढ़ भूगोल', question: 'छत्तीसगढ़ में ‘धान का कटोरा’ मुख्य रूप से किस भौगोलिक क्षेत्र को कहा जाता है?', options: ['बस्तर पठार', 'छत्तीसगढ़ का मैदान', 'सरगुजा बेसिन', 'जशपुर पाट'], correct: 1, explanation: 'महानदी बेसिन में स्थित उपजाऊ छत्तीसगढ़ के मैदान को धान का कटोरा कहा जाता है।' },
+        { id: 'q23', exam: 'CGPSC', subject: 'छत्तीसगढ़ सामान्य ज्ञान', question: 'छत्तीसगढ़ राज्य के प्रथम मुख्यमंत्री कौन थे?', options: ['अजीत जोगी', 'डॉ. रमन सिंह', 'दिनेश नंदन सहाय', 'भूपेश बघेल'], correct: 0, explanation: 'अजीत जोगी 1 नवंबर 2000 को छत्तीसगढ़ के प्रथम मुख्यमंत्री बने थे।' },
+        { id: 'q24', exam: 'CGPSC', subject: 'छत्तीसगढ़ भूगोल', question: 'प्रसिद्ध ‘कुटुमसर गुफाएँ’ किस राष्ट्रीय उद्यान में स्थित हैं?', options: ['इंद्रावती राष्ट्रीय उद्यान', 'कांगेर घाटी राष्ट्रीय उद्यान', 'गुरु घासीदास राष्ट्रीय उद्यान', 'अचानकमार'], correct: 1, explanation: 'कुटुमसर की प्राकृतिक चूना-पत्थर गुफाएँ बस्तर के कांगेर घाटी राष्ट्रीय उद्यान में स्थित हैं।' },
+        { id: 'q25', exam: 'CGPSC', subject: 'छत्तीसगढ़ इतिहास', question: 'किसे ‘छत्तीसगढ़ का खजुराहो’ कहा जाता है?', options: ['महामाया मंदिर', 'दंतेश्वरी मंदिर', 'राजीव लोचन मंदिर', 'भोरमदेव मंदिर'], correct: 3, explanation: 'कबीरधाम जिले में स्थित भोरमदेव मंदिर को इसकी स्थापत्य कला के कारण छत्तीसगढ़ का खजुराहो कहा जाता है।' },
+
+        // व्यापम (9 प्रश्न)
         { id: 'q6', exam: 'व्यापम', subject: 'हिंदी व्याकरण', question: '‘नीलकमल’ शब्द में कौन-सा समास है?', options: ['तत्पुरुष', 'कर्मधारय', 'द्वंद्व', 'बहुव्रीहि'], correct: 1, explanation: 'जिस समास में विशेषण-विशेष्य संबंध हो (नीला है जो कमल), वहाँ कर्मधारय समास होता है।' },
         { id: 'q7', exam: 'व्यापम', subject: 'छत्तीसगढ़ पंचायती राज', question: '73वें संविधान संशोधन द्वारा कौन-सी अनुसूची जोड़ी गई?', options: ['9वीं', '10वीं', '11वीं', '12वीं'], correct: 2, explanation: '73वें संविधान संशोधन (1992) द्वारा 11वीं अनुसूची जोड़ी गई, जिसमें 29 विषय शामिल हैं।' },
         { id: 'q8', exam: 'व्यापम', subject: 'कंप्यूटर ज्ञान', question: 'कंप्यूटर में RAM किस प्रकार की मेमोरी है?', options: ['स्थायी मेमोरी', 'अस्थायी (वोलाटाइल) मेमोरी', 'द्वितीयक मेमोरी', 'ऑप्टिकल मेमोरी'], correct: 1, explanation: 'RAM (रैंडम एक्सेस मेमोरी) एक अस्थायी मेमोरी है; बिजली बंद होते ही इसका डेटा मिट जाता है।' },
+        { id: 'q26', exam: 'व्यापम', subject: 'हिंदी व्याकरण', question: '‘विद्यार्थी’ शब्द का सही संधि-विच्छेद कौन-सा है?', options: ['विद्या + अर्थी', 'विद्य + आर्थी', 'विद्या + रथी', 'विद + अर्थी'], correct: 0, explanation: 'विद्या + अर्थी = विद्यार्थी (दीर्घ स्वर संधि: आ + अ = आ)।' },
+        { id: 'q27', exam: 'व्यापम', subject: 'हिंदी व्याकरण', question: '‘पीताम्बर’ (पीले हैं वस्त्र जिसके अर्थात् श्रीकृष्ण) में कौन-सा समास है?', options: ['अव्ययीभाव', 'द्विगु', 'बहुव्रीहि', 'द्वंद्व'], correct: 2, explanation: 'जब दोनों पद मिलकर किसी तीसरे विशेष अर्थ (श्रीकृष्ण/विष्णु) की ओर संकेत करें तो बहुव्रीहि समास होता है।' },
+        { id: 'q28', exam: 'व्यापम', subject: 'कंप्यूटर ज्ञान', question: 'कंप्यूटर में किसी चयनित टेक्स्ट को ‘कॉपी’ करने की शॉर्टकट कुंजी क्या है?', options: ['Ctrl + X', 'Ctrl + C', 'Ctrl + V', 'Ctrl + P'], correct: 1, explanation: 'Ctrl + C का उपयोग कॉपी, Ctrl + X का कट और Ctrl + V का पेस्ट करने हेतु होता है।' },
+        { id: 'q29', exam: 'व्यापम', subject: 'कंप्यूटर ज्ञान', question: 'इंटरनेट में ‘HTTP’ का पूरा नाम क्या है?', options: ['HyperText Transfer Protocol', 'HighText Transfer Program', 'HyperText Transmission Process', 'HomeText Transfer Protocol'], correct: 0, explanation: 'HTTP (HyperText Transfer Protocol) वेब ब्राउज़र व सर्वर के बीच डेटा आदान-प्रदान का नियम है।' },
+        { id: 'q30', exam: 'व्यापम', subject: 'कंप्यूटर ज्ञान', question: 'CPU का कौन-सा भाग सभी अंकगणितीय और तार्किक गणनाएँ करता है?', options: ['ROM', 'RAM', 'ALU', 'UPS'], correct: 2, explanation: 'ALU (Arithmetic Logic Unit) जोड़, घटाव, तुलना जैसी सभी गणनाएँ संपादित करता है।' },
+        { id: 'q31', exam: 'व्यापम', subject: 'छत्तीसगढ़ पंचायती राज', question: 'छत्तीसगढ़ में ग्राम सभा की बैठक हेतु सामान्य गणपूर्ति (कोरम) कितनी होती है?', options: ['कुल सदस्यों का 1/2', 'कुल सदस्यों का 1/10', 'कुल सदस्यों का 1/4', 'कुल सदस्यों का 1/5'], correct: 1, explanation: 'ग्राम सभा की बैठक के लिए कुल सदस्यों का कम से कम 1/10 (दसवाँ भाग) उपस्थित होना आवश्यक है।' },
+
+        // SSC/रेलवे (10 प्रश्न)
         { id: 'q9', exam: 'SSC/रेलवे', subject: 'सामान्य विज्ञान', question: 'मानव शरीर की सबसे बड़ी ग्रंथि कौन-सी है?', options: ['अग्नाशय', 'यकृत (Liver)', 'पीयूष ग्रंथि', 'थायरॉइड'], correct: 1, explanation: 'यकृत मानव शरीर की सबसे बड़ी ग्रंथि है, जो पित्त रस का निर्माण करती है।' },
         { id: 'q10', exam: 'SSC/रेलवे', subject: 'सामान्य विज्ञान', question: 'निर्वात में प्रकाश की चाल लगभग कितनी होती है?', options: ['3×10⁸ मी./से.', '3×10⁶ मी./से.', '3×10⁵ मी./से.', '3×10⁷ मी./से.'], correct: 0, explanation: 'निर्वात में प्रकाश की चाल लगभग 3 लाख किलोमीटर प्रति सेकंड (3×10⁸ मीटर/सेकंड) होती है।' },
         { id: 'q11', exam: 'SSC/रेलवे', subject: 'भारतीय इतिहास', question: 'सिंधु घाटी सभ्यता का प्रसिद्ध गोदीवाड़ा (बंदरगाह) कहाँ मिला है?', options: ['हड़प्पा', 'मोहनजोदड़ो', 'लोथल', 'कालीबंगा'], correct: 2, explanation: 'गुजरात के लोथल (भोगवा नदी तट) से प्राचीन गोदीवाड़ा के प्रमाण प्राप्त हुए हैं।' },
+        { id: 'q32', exam: 'SSC/रेलवे', subject: 'सामान्य विज्ञान', question: 'विटामिन C का रासायनिक नाम क्या है?', options: ['रेटिनॉल', 'थायमिन', 'एस्कॉर्बिक अम्ल', 'कैल्सिफेरॉल'], correct: 2, explanation: 'विटामिन C को एस्कॉर्बिक अम्ल कहते हैं; इसकी कमी से स्कर्वी रोग होता है।' },
+        { id: 'q33', exam: 'SSC/रेलवे', subject: 'सामान्य विज्ञान', question: 'विद्युत धारा (Electric Current) का SI मात्रक क्या है?', options: ['एम्पियर', 'वोल्ट', 'ओम', 'वाट'], correct: 0, explanation: 'विद्युत धारा का SI मात्रक एम्पियर (Ampere) है।' },
+        { id: 'q34', exam: 'SSC/रेलवे', subject: 'सामान्य विज्ञान', question: 'खाने के सोडे (बेकिंग सोडा) का रासायनिक सूत्र क्या है?', options: ['NaCl', 'NaHCO₃', 'CaCO₃', 'NaOH'], correct: 1, explanation: 'बेकिंग सोडा (सोडियम बाइकार्बोनेट) का सूत्र NaHCO₃ है।' },
+        { id: 'q35', exam: 'SSC/रेलवे', subject: 'भारत का भूगोल', question: 'श्रीनगर से कन्याकुमारी को जोड़ने वाला भारत का सबसे लंबा राष्ट्रीय राजमार्ग कौन-सा है?', options: ['NH-19', 'NH-27', 'NH-48', 'NH-44'], correct: 3, explanation: 'NH-44 भारत का सबसे लंबा राष्ट्रीय राजमार्ग है, जो उत्तर में श्रीनगर से दक्षिण में कन्याकुमारी तक जाता है।' },
+        { id: 'q36', exam: 'SSC/रेलवे', subject: 'भारतीय इतिहास', question: 'पानीपत का प्रथम युद्ध (1526 ई.) किन दो शासकों के बीच हुआ था?', options: ['बाबर और इब्राहिम लोदी', 'अकबर और हेमू', 'हुमायूँ और शेरशाह', 'मराठा और अहमदशाह अब्दाली'], correct: 0, explanation: '21 अप्रैल 1526 को बाबर ने इब्राहिम लोदी को हराकर भारत में मुगल साम्राज्य की नींव रखी।' },
+        { id: 'q37', exam: 'SSC/रेलवे', subject: 'भूगोल', question: 'सौर मंडल का सबसे बड़ा ग्रह कौन-सा है?', options: ['शनि', 'मंगल', 'बृहस्पति', 'शुक्र'], correct: 2, explanation: 'बृहस्पति (Jupiter) सौर मंडल का सबसे बड़ा ग्रह है।' },
+        { id: 'q38', exam: 'SSC/रेलवे', subject: 'सामान्य ज्ञान', question: 'भारतीय रेलवे का राष्ट्रीयकरण किस वर्ष किया गया था?', options: ['1947', '1950', '1956', '1962'], correct: 1, explanation: 'भारतीय रेलवे का राष्ट्रीयकरण वर्ष 1950 में हुआ था।' },
+
+        // UPSC (7 प्रश्न)
         { id: 'q12', exam: 'UPSC', subject: 'भारतीय राजव्यवस्था', question: 'संविधान के किस अनुच्छेद के अंतर्गत ‘अस्पृश्यता का अंत’ किया गया है?', options: ['अनुच्छेद 15', 'अनुच्छेद 16', 'अनुच्छेद 17', 'अनुच्छेद 18'], correct: 2, explanation: 'अनुच्छेद 17 अस्पृश्यता को पूर्णतः समाप्त करता है और इसका आचरण दंडनीय अपराध है।' },
         { id: 'q13', exam: 'UPSC', subject: 'भारत का भूगोल', question: 'प्रायद्वीपीय भारत के पठार का निर्माण किस प्राचीन भू-भाग से हुआ है?', options: ['अंगारा लैंड', 'गोंडवाना लैंड', 'टेथिस सागर', 'लावरेशिया'], correct: 1, explanation: 'प्रायद्वीपीय पठार प्राचीन गोंडवाना लैंड का हिस्सा है।' },
+        { id: 'q39', exam: 'UPSC', subject: 'भारतीय राजव्यवस्था', question: 'भारतीय संविधान में ‘मौलिक कर्तव्य’ किस संविधान संशोधन द्वारा जोड़े गए?', options: ['24वाँ संशोधन', '42वाँ संशोधन (1976)', '44वाँ संशोधन', '86वाँ संशोधन'], correct: 1, explanation: 'स्वर्ण सिंह समिति की सिफ़ारिश पर 42वें संशोधन (1976) द्वारा भाग 4A में मौलिक कर्तव्य जोड़े गए।' },
+        { id: 'q40', exam: 'UPSC', subject: 'भारतीय राजव्यवस्था', question: 'भारत के राष्ट्रपति पर महाभियोग चलाने की प्रक्रिया किस अनुच्छेद में वर्णित है?', options: ['अनुच्छेद 52', 'अनुच्छेद 56', 'अनुच्छेद 61', 'अनुच्छेद 72'], correct: 2, explanation: 'अनुच्छेद 61 संविधान के अतिक्रमण पर राष्ट्रपति के महाभियोग की प्रक्रिया बताता है।' },
+        { id: 'q41', exam: 'UPSC', subject: 'आधुनिक भारत', question: '1857 के विद्रोह के दौरान लखनऊ से नेतृत्व किसने किया था?', options: ['बेगम हज़रत महल', 'रानी लक्ष्मीबाई', 'नाना साहेब', 'कुँवर सिंह'], correct: 0, explanation: 'लखनऊ (अवध) में 1857 की क्रांति का नेतृत्व बेगम हज़रत महल ने किया था।' },
+        { id: 'q42', exam: 'UPSC', subject: 'भारत का भूगोल', question: 'कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?', options: ['6', '7', '8', '9'], correct: 2, explanation: 'कर्क रेखा 8 राज्यों (गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा, मिज़ोरम) से गुजरती है।' },
+        { id: 'q43', exam: 'UPSC', subject: 'भारतीय अर्थव्यवस्था', question: 'भारत में ‘वस्तु एवं सेवा कर’ (GST) किस तिथि से लागू किया गया?', options: ['1 अप्रैल 2016', '8 नवंबर 2016', '1 अप्रैल 2017', '1 जुलाई 2017'], correct: 3, explanation: '101वें संविधान संशोधन के बाद 1 जुलाई 2017 को देशभर में GST लागू हुआ।' },
+
+        // TET (6 प्रश्न)
         { id: 'q14', exam: 'TET', subject: 'बाल विकास (CDP)', question: 'लेव वायगोत्स्की के सिद्धांत में ‘ZPD’ का अर्थ क्या है?', options: ['समीपस्थ विकास क्षेत्र', 'व्यक्तिगत विकास क्षेत्र', 'प्राथमिक शिक्षा क्षेत्र', 'शून्य विकास स्तर'], correct: 0, explanation: 'ZPD (Zone of Proximal Development) बच्चे की स्वतंत्र क्षमता और सहायता से सीखने की क्षमता का अंतर है।' },
         { id: 'q15', exam: 'TET', subject: 'बाल विकास (CDP)', question: '‘किशोरावस्था बड़े संघर्ष, तनाव, तूफान और विरोध की अवस्था है’ — यह कथन किसका है?', options: ['जीन पियाजे', 'स्टेनली हॉल', 'बी.एफ. स्किनर', 'थॉर्नडाइक'], correct: 1, explanation: 'स्टेनली हॉल ने किशोरावस्था को तनाव और तूफान की अवस्था कहा है।' },
+        { id: 'q44', exam: 'TET', subject: 'बाल विकास (CDP)', question: 'जीन पियाजे के अनुसार ‘मूर्त संक्रियात्मक अवस्था’ की आयु अवधि क्या है?', options: ['2 से 7 वर्ष', '7 से 11 वर्ष', '0 से 2 वर्ष', '11 से 15 वर्ष'], correct: 1, explanation: '7 से 11 वर्ष की आयु में बच्चा मूर्त वस्तुओं के आधार पर तार्किक चिंतन करने लगता है।' },
+        { id: 'q45', exam: 'TET', subject: 'शिक्षा अधिनियम', question: 'निःशुल्क एवं अनिवार्य बाल शिक्षा का अधिकार अधिनियम (RTE 2009) कब से लागू हुआ?', options: ['1 अप्रैल 2010', '15 अगस्त 2009', '26 जनवरी 2010', '1 जुलाई 2011'], correct: 0, explanation: 'RTE 2009 संपूर्ण देश में 1 अप्रैल 2010 से लागू हुआ।' },
+        { id: 'q46', exam: 'TET', subject: 'शिक्षा नीति', question: 'राष्ट्रीय शिक्षा नीति (NEP) 2020 में स्कूली शिक्षा का नया पाठ्यक्रम ढाँचा क्या है?', options: ['10+2', '5+4+3+2', '5+3+3+4', '4+4+4+2'], correct: 2, explanation: 'NEP 2020 में फाउंडेशनल (5), प्रिपरेटरी (3), मिडिल (3) और सेकेंडरी (4) यानी 5+3+3+4 ढाँचा है।' },
+        { id: 'q47', exam: 'TET', subject: 'बाल विकास (CDP)', question: 'अधिगम का ‘प्रयास एवं त्रुटि’ (Trial and Error) सिद्धांत किस मनोवैज्ञानिक ने दिया?', options: ['पावलॉव', 'ई.एल. थॉर्नडाइक', 'कोहलर', 'बंडूरा'], correct: 1, explanation: 'ई.एल. थॉर्नडाइक ने बिल्ली पर प्रयोग करके प्रयास एवं त्रुटि सिद्धांत प्रतिपादित किया।' },
+
+        // पुलिस/वन (5 प्रश्न)
         { id: 'q16', exam: 'पुलिस/वन', subject: 'सामान्य ज्ञान', question: 'भारत का सबसे बड़ा राष्ट्रीय उद्यान क्षेत्रफल की दृष्टि से कौन-सा है?', options: ['काजीरंगा', 'हेमिस राष्ट्रीय उद्यान', 'जिम कॉर्बेट', 'कान्हा'], correct: 1, explanation: 'लद्दाख में स्थित हेमिस राष्ट्रीय उद्यान भारत का सबसे बड़ा राष्ट्रीय उद्यान है।' },
         { id: 'q17', exam: 'पुलिस/वन', subject: 'करंट अफेयर्स', question: 'राष्ट्रीय पंचायती राज दिवस प्रतिवर्ष किस तिथि को मनाया जाता है?', options: ['2 अक्टूबर', '26 जनवरी', '24 अप्रैल', '14 नवंबर'], correct: 2, explanation: '73वाँ संविधान संशोधन 24 अप्रैल 1993 से लागू हुआ, इसलिए प्रतिवर्ष 24 अप्रैल को यह दिवस मनाया जाता है।' },
-        { id: 'q18', exam: 'CGPSC', subject: 'छत्तीसगढ़ सामान्य ज्ञान', question: 'छत्तीसगढ़ राज्य की स्थापना किस तिथि को हुई थी?', options: ['1 नवंबर 2000', '9 नवंबर 2000', '15 नवंबर 2000', '2 अक्टूबर 2000'], correct: 0, explanation: 'छत्तीसगढ़ राज्य का गठन 1 नवंबर 2000 को मध्य प्रदेश पुनर्गठन अधिनियम के अंतर्गत हुआ।' }
+        { id: 'q48', exam: 'पुलिस/वन', subject: 'पर्यावरण व वन्यजीव', question: 'भारत में बाघ संरक्षण हेतु ‘प्रोजेक्ट टाइगर’ किस वर्ष शुरू किया गया था?', options: ['1970', '1973', '1980', '1986'], correct: 1, explanation: 'बाघों की संख्या बढ़ाने के लिए भारत सरकार ने 1973 में प्रोजेक्ट टाइगर शुरू किया।' },
+        { id: 'q49', exam: 'पुलिस/वन', subject: 'प्रमुख दिवस', question: 'विश्व पर्यावरण दिवस प्रतिवर्ष किस तिथि को मनाया जाता है?', options: ['5 जून', '22 अप्रैल', '16 सितंबर', '2 फरवरी'], correct: 0, explanation: 'संयुक्त राष्ट्र द्वारा प्रतिवर्ष 5 जून को विश्व पर्यावरण दिवस मनाया जाता है।' },
+        { id: 'q50', exam: 'पुलिस/वन', subject: 'संविधान', question: 'भारतीय संविधान में ‘आपातकालीन प्रावधान’ किस भाग में शामिल हैं?', options: ['भाग 14', 'भाग 15', 'भाग 17', 'भाग 18'], correct: 3, explanation: 'संविधान के भाग 18 (अनुच्छेद 352 से 360) में आपातकालीन उपबंध दिए गए हैं।' }
       ],
       mockTests: [
         { id: 'test-cgpsc-01', title: 'CGPSC प्रारंभिक परीक्षा 2026 - टेस्ट 01', exam: 'CGPSC', durationMin: 15, posMarks: 2, negMarks: 0.66 },
-        { id: 'test-vyapam-01', title: 'व्यापम संयुक्त भर्ती अभ्यास टेस्ट 01', exam: 'व्यापम', durationMin: 10, posMarks: 1, negMarks: 0.25 },
-        { id: 'test-ssc-01', title: 'SSC एवं रेलवे सामान्य अध्ययन टेस्ट', exam: 'SSC/रेलवे', durationMin: 10, posMarks: 2, negMarks: 0.5 },
+        { id: 'test-vyapam-01', title: 'व्यापम संयुक्त भर्ती अभ्यास टेस्ट 01', exam: 'व्यापम', durationMin: 12, posMarks: 1, negMarks: 0.25 },
+        { id: 'test-ssc-01', title: 'SSC एवं रेलवे सामान्य अध्ययन टेस्ट', exam: 'SSC/रेलवे', durationMin: 12, posMarks: 2, negMarks: 0.5 },
+        { id: 'test-upsc-01', title: 'UPSC सामान्य अध्ययन अभ्यास टेस्ट', exam: 'UPSC', durationMin: 10, posMarks: 2, negMarks: 0.66 },
         { id: 'test-tet-01', title: 'शिक्षक पात्रता (TET) - बाल विकास विशेष', exam: 'TET', durationMin: 10, posMarks: 1, negMarks: 0 },
-        { id: 'test-all-01', title: 'मिश्रित महा-मॉक टेस्ट (सभी विषय)', exam: 'सभी', durationMin: 15, posMarks: 2, negMarks: 0.66 }
+        { id: 'test-police-01', title: 'पुलिस व वन रक्षक सामान्य ज्ञान टेस्ट', exam: 'पुलिस/वन', durationMin: 10, posMarks: 1, negMarks: 0 },
+        { id: 'test-all-01', title: 'मिश्रित महा-मॉक टेस्ट (सभी 50 प्रश्न)', exam: 'सभी', durationMin: 40, posMarks: 2, negMarks: 0.66 }
       ],
       diary: [],
       testHistory: []
@@ -1073,10 +1629,33 @@
       countdownTimer: null
     };
 
+    function mergeById(existingList, defaultList) {
+      const existing = Array.isArray(existingList) ? existingList : [];
+      const seen = new Set(existing.map(x => x.id));
+      const merged = [...existing];
+      for (const item of defaultList) {
+        if (!seen.has(item.id)) merged.push(JSON.parse(JSON.stringify(item)));
+      }
+      return merged;
+    }
+
     function loadData() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) return JSON.parse(raw);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          // पुराने यूज़र्स का डेटा सुरक्षित रखते हुए नए डिफ़ॉल्ट प्रश्न, स्लाइड्स, सिलेबस और टेस्ट स्वतः जोड़ें
+          return {
+            settings: { ...DEFAULT_DATA.settings, ...(parsed.settings || {}) },
+            syllabus: mergeById(parsed.syllabus, DEFAULT_DATA.syllabus),
+            currentAffairs: mergeById(parsed.currentAffairs, DEFAULT_DATA.currentAffairs),
+            slideDecks: mergeById(parsed.slideDecks, DEFAULT_DATA.slideDecks),
+            questions: mergeById(parsed.questions, DEFAULT_DATA.questions),
+            mockTests: mergeById(parsed.mockTests, DEFAULT_DATA.mockTests),
+            diary: Array.isArray(parsed.diary) ? parsed.diary : [],
+            testHistory: Array.isArray(parsed.testHistory) ? parsed.testHistory : []
+          };
+        }
       } catch (e) {}
       return JSON.parse(JSON.stringify(DEFAULT_DATA));
     }
@@ -1325,7 +1904,7 @@
         const slide = deck.slides[idx] || deck.slides[0];
         const total = deck.slides.length;
         return `
-          <article class="slide-print-sheet bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <article data-deck-id="${deck.id}" class="slide-print-sheet bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
             <div class="bg-slate-50 border-b border-slate-200 px-4 py-3 flex flex-wrap items-center justify-between gap-2">
               <div>
                 <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-blue-100 text-navy-900">${deck.exam}</span>
@@ -1610,6 +2189,7 @@
       }).join('');
 
       renderHome();
+      renderTestHistory();
       showToast('मॉक टेस्ट परिणाम तैयार है!', 'success');
     };
 
@@ -1727,15 +2307,21 @@
     };
 
     function renderAdminLists() {
-      document.getElementById('admin-questions-list').innerHTML = appData.questions.slice(0, 12).map(q => `
-        <div class="bg-white rounded-xl p-3 border border-slate-200 flex items-center justify-between gap-2 text-xs">
+      const qFilterEl = document.getElementById('admin-q-filter');
+      const qFilter = qFilterEl ? qFilterEl.value || 'सभी' : 'सभी';
+      const filteredQs = qFilter === 'सभी' ? appData.questions : appData.questions.filter(q => q.exam === qFilter);
+      const qCountEl = document.getElementById('admin-q-count');
+      if (qCountEl) qCountEl.textContent = filteredQs.length;
+
+      document.getElementById('admin-questions-list').innerHTML = filteredQs.map(q => `
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-200 flex items-center justify-between gap-2 text-xs">
           <div class="min-w-0">
-            <span class="font-bold text-navy-900">[${q.exam}]</span>
-            <span class="text-slate-700 truncate">${q.question}</span>
+            <span class="font-bold text-navy-900">[${escapeHtml(q.exam)}]</span>
+            <span class="text-slate-700">${escapeHtml(q.question)}</span>
           </div>
           <button onclick="deleteQuestion('${q.id}')" class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-600 font-bold shrink-0">हटाएँ</button>
         </div>
-      `).join('');
+      `).join('') || '<p class="text-xs text-slate-500 p-3 text-center">इस परीक्षा श्रेणी में अभी कोई प्रश्न नहीं है।</p>';
 
       document.getElementById('admin-slides-list').innerHTML = appData.slideDecks.map(d => `
         <div class="bg-white rounded-xl p-3 border border-slate-200 flex items-center justify-between gap-2 text-xs">
@@ -1871,27 +2457,330 @@
       showToast('डिफ़ॉल्ट डेमो डेटा रीसेट हो गया!', 'warn');
     };
 
+    // ================= सुरक्षित HTML एस्केप =================
+    function escapeHtml(str) {
+      return String(str ?? '').replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+
+    // ================= आज का त्वरित प्रश्न (Daily Quiz) =================
+    let dailyQuizIndex = Math.floor(Date.now() / 86400000);
+    let dailyQuizAnswered = false;
+
+    function getDailyQuizQuestion() {
+      const pool = appData.questions || [];
+      if (!pool.length) return null;
+      return pool[Math.abs(dailyQuizIndex) % pool.length];
+    }
+
+    function renderDailyQuiz() {
+      const q = getDailyQuizQuestion();
+      const qEl = document.getElementById('daily-quiz-q');
+      const optEl = document.getElementById('daily-quiz-options');
+      const tagEl = document.getElementById('daily-quiz-tag');
+      const fbEl = document.getElementById('daily-quiz-feedback');
+      if (!q || !qEl || !optEl) return;
+
+      tagEl.textContent = `${q.exam} • ${q.subject}`;
+      qEl.textContent = q.question;
+      fbEl.classList.add('hidden');
+      dailyQuizAnswered = false;
+
+      const letters = ['A', 'B', 'C', 'D'];
+      optEl.innerHTML = q.options.map((opt, i) => `
+        <button onclick="answerDailyQuiz(${i})" id="dq-opt-${i}" class="text-left px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:border-royal-600 hover:bg-blue-50 text-xs sm:text-sm font-medium text-slate-800 transition flex items-center gap-2.5">
+          <span class="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 text-xs font-extrabold flex items-center justify-center shrink-0">${letters[i]}</span>
+          <span>${escapeHtml(opt)}</span>
+        </button>
+      `).join('');
+    }
+
+    window.answerDailyQuiz = function(choice) {
+      if (dailyQuizAnswered) return;
+      dailyQuizAnswered = true;
+      const q = getDailyQuizQuestion();
+      if (!q) return;
+      const ok = choice === q.correct;
+      const fbEl = document.getElementById('daily-quiz-feedback');
+
+      q.options.forEach((_, i) => {
+        const btn = document.getElementById(`dq-opt-${i}`);
+        if (!btn) return;
+        btn.disabled = true;
+        if (i === q.correct) {
+          btn.className = 'text-left px-3.5 py-2.5 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-xs sm:text-sm font-bold text-emerald-900 flex items-center gap-2.5';
+        } else if (i === choice && !ok) {
+          btn.className = 'text-left px-3.5 py-2.5 rounded-xl border-2 border-rose-500 bg-rose-50 text-xs sm:text-sm font-bold text-rose-900 flex items-center gap-2.5';
+        }
+      });
+
+      fbEl.className = ok
+        ? 'text-xs rounded-xl p-3 border border-emerald-200 bg-emerald-50 text-emerald-900 leading-relaxed'
+        : 'text-xs rounded-xl p-3 border border-rose-200 bg-rose-50 text-rose-900 leading-relaxed';
+      fbEl.innerHTML = `<strong>${ok ? '🎉 बिल्कुल सही!' : '❌ गलत उत्तर।'}</strong> ${escapeHtml(q.explanation)}`;
+      fbEl.classList.remove('hidden');
+
+      if (!ok && !appData.diary.some(d => d.qId === q.id)) {
+        appData.diary.unshift({
+          id: 'd_dq_' + Date.now(),
+          qId: q.id,
+          exam: q.exam,
+          subject: q.subject,
+          question: q.question,
+          options: q.options,
+          userChoice: choice,
+          correct: q.correct,
+          explanation: q.explanation,
+          date: new Date().toLocaleDateString('hi-IN'),
+          revised: false
+        });
+        saveData();
+        renderHomeBadgeOnly();
+        showToast('यह प्रश्न आपकी रिवीज़न डायरी में जोड़ दिया गया!', 'info');
+      }
+    };
+
+    window.nextDailyQuiz = function() {
+      dailyQuizIndex++;
+      renderDailyQuiz();
+    };
+
+    function renderHomeBadgeOnly() {
+      const pendingDiary = appData.diary.filter(d => !d.revised).length;
+      const statEl = document.getElementById('hero-stat-diary');
+      if (statEl) statEl.textContent = pendingDiary;
+      ['diary-badge-desk', 'diary-badge-mob'].forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (pendingDiary > 0) {
+          el.textContent = pendingDiary;
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+    }
+
+    // ================= टेस्ट इतिहास एवं प्रदर्शन =================
+    function renderTestHistory() {
+      const listEl = document.getElementById('test-history-list');
+      const clearBtn = document.getElementById('clear-history-btn');
+      if (!listEl) return;
+      const history = appData.testHistory || [];
+      if (clearBtn) clearBtn.classList.toggle('hidden', history.length === 0);
+
+      if (!history.length) {
+        listEl.innerHTML = `<p class="text-xs text-slate-500 bg-slate-50 border border-dashed border-slate-200 rounded-xl p-4 text-center">अभी तक कोई मॉक टेस्ट सबमिट नहीं किया गया है। ऊपर से कोई भी टेस्ट शुरू करें!</p>`;
+        return;
+      }
+
+      listEl.innerHTML = history.slice(0, 10).map(h => {
+        const total = (h.correct || 0) + (h.wrong || 0);
+        const acc = total ? Math.round((h.correct / total) * 100) : 0;
+        return `
+          <div class="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs">
+            <div class="min-w-0">
+              <div class="font-extrabold text-navy-900 truncate">${escapeHtml(h.title)}</div>
+              <div class="text-[11px] text-slate-500">${escapeHtml(h.date || '')} • सही: ${h.correct} | गलत: ${h.wrong} | सटीकता: ${acc}%</div>
+            </div>
+            <div class="px-3 py-1 rounded-lg bg-blue-100 text-navy-900 font-extrabold shrink-0">स्कोर: ${h.score}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    window.clearTestHistory = function() {
+      openModal(`
+        <h3 class="text-base font-extrabold text-rose-700">टेस्ट इतिहास साफ करें?</h3>
+        <p class="text-xs text-slate-600">आपकी रिवीज़न डायरी और सिलेबस प्रगति सुरक्षित रहेंगी।</p>
+        <div class="flex justify-end gap-2">
+          <button onclick="closeModal()" class="px-4 py-2 rounded-xl bg-slate-100 text-xs font-bold">रद्द करें</button>
+          <button onclick="appData.testHistory = []; saveData(); renderTestHistory(); closeModal(); showToast('टेस्ट इतिहास साफ हो गया।', 'info');" class="px-4 py-2 rounded-xl bg-rose-600 text-white text-xs font-bold">साफ करें</button>
+        </div>
+      `);
+    };
+
+    // ================= बुकमार्क एवं परिणाम शेयर =================
+    window.bookmarkCurrentRunnerQuestion = function() {
+      const r = uiState.runner;
+      if (!r) return;
+      const q = r.questions[r.index];
+      if (!q) return;
+      if (appData.diary.some(d => d.qId === q.id)) {
+        showToast('यह प्रश्न पहले से आपकी डायरी में सहेजा हुआ है!', 'info');
+        return;
+      }
+      appData.diary.unshift({
+        id: 'd_bm_' + Date.now(),
+        qId: q.id,
+        exam: q.exam,
+        subject: q.subject,
+        question: q.question,
+        options: q.options,
+        correct: q.correct,
+        explanation: q.explanation,
+        date: new Date().toLocaleDateString('hi-IN'),
+        revised: false
+      });
+      saveData();
+      renderHomeBadgeOnly();
+      showToast('⭐ प्रश्न रिवीज़न डायरी में सहेजा गया!', 'success');
+    };
+
+    window.shareTestResult = async function() {
+      const name = document.getElementById('result-test-name')?.textContent || 'मॉक टेस्ट';
+      const score = document.getElementById('res-score')?.textContent || '0';
+      const ok = document.getElementById('res-correct')?.textContent || '0';
+      const wrong = document.getElementById('res-wrong')?.textContent || '0';
+      const acc = document.getElementById('res-accuracy')?.textContent || '0%';
+      const text = `🏆 सफलता परीक्षा हब — मॉक टेस्ट स्कोरकार्ड\nटेस्ट: ${name}\nकुल प्राप्तांक: ${score}\nसही: ${ok} | गलत: ${wrong} | सटीकता: ${acc}\n\nआप भी फ्री अभ्यास करें:\nhttps://rp8877840-ai.github.io/safalta-pariksha-hub/`;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: 'सफलता परीक्षा हब — परिणाम', text });
+          return;
+        } catch (e) {}
+      }
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast('परिणाम कॉपी हो गया — WhatsApp पर पेस्ट करके शेयर करें!', 'success');
+      } catch (e) {
+        showToast('शेयर करने के लिए ब्राउज़र अनुमति नहीं मिली।', 'warn');
+      }
+    };
+
+    // ================= नोट्स पर मोबाइल स्वाइप सपोर्ट =================
+    (function setupNotesSwipe() {
+      let touchStartX = 0;
+      const box = document.getElementById('notes-decks-container');
+      if (!box) return;
+      box.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      box.addEventListener('touchend', (e) => {
+        const diff = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(diff) < 60) return;
+        const article = e.target.closest('article[data-deck-id]');
+        if (!article) return;
+        const deckId = article.getAttribute('data-deck-id');
+        const deck = appData.slideDecks.find(d => d.id === deckId);
+        if (!deck || deck.slides.length < 2) return;
+        changeSlide(deckId, diff < 0 ? 1 : -1, deck.slides.length);
+      }, { passive: true });
+    })();
+
+    // ================= PWA इंस्टॉल व Service Worker =================
+    let deferredInstallPrompt = null;
+    const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+
+    function showInstallUI() {
+      if (isStandalone) return;
+      const hBtn = document.getElementById('install-pwa-btn');
+      if (hBtn) { hBtn.classList.remove('hidden'); hBtn.classList.add('flex'); }
+      const banner = document.getElementById('pwa-install-banner');
+      if (banner && localStorage.getItem('safalta_pwa_dismissed') !== '1') {
+        banner.classList.remove('hidden');
+      }
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      showInstallUI();
+    });
+
+    window.addEventListener('appinstalled', () => {
+      deferredInstallPrompt = null;
+      document.getElementById('install-pwa-btn')?.classList.add('hidden');
+      document.getElementById('pwa-install-banner')?.classList.add('hidden');
+      showToast('सफलता परीक्षा हब आपके डिवाइस पर इंस्टॉल हो गया!', 'success');
+    });
+
+    window.triggerPwaInstall = async function() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const { outcome } = await deferredInstallPrompt.userChoice;
+        if (outcome === 'accepted') {
+          deferredInstallPrompt = null;
+          document.getElementById('pwa-install-banner')?.classList.add('hidden');
+        }
+        return;
+      }
+      // iOS Safari या अनसपोर्टेड ब्राउज़र के लिए हिंदी निर्देश
+      openModal(`
+        <h3 class="text-base font-extrabold text-navy-900">📲 मोबाइल में ऐप की तरह जोड़ें</h3>
+        <div class="text-xs text-slate-700 space-y-2 leading-relaxed">
+          <p><strong>Android (Chrome):</strong> ऊपर दाएँ <strong>⋮</strong> मेनू पर टैप करें → <strong>"Install app" / "Add to Home screen"</strong> चुनें।</p>
+          <p><strong>iPhone / iPad (Safari):</strong> नीचे <strong>Share (↑)</strong> बटन पर टैप करें → <strong>"Add to Home Screen"</strong> चुनें।</p>
+        </div>
+        <div class="flex justify-end">
+          <button onclick="closeModal()" class="px-4 py-2 rounded-xl bg-navy-900 text-white text-xs font-bold">समझ गया</button>
+        </div>
+      `);
+    };
+
+    window.dismissInstallBanner = function() {
+      localStorage.setItem('safalta_pwa_dismissed', '1');
+      document.getElementById('pwa-install-banner')?.classList.add('hidden');
+    };
+
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+
     // ================= प्रारंभिक लोड =================
     function populateSelects() {
       const allOpts = EXAM_LIST.map(e => `<option value="${e}">${e}</option>`).join('');
       const examOnlyOpts = EXAM_LIST.filter(e => e !== 'सभी').map(e => `<option value="${e}">${e}</option>`).join('');
-      ['notes-exam-filter', 'test-exam-filter'].forEach(id => document.getElementById(id).innerHTML = allOpts);
-      ['aq-exam', 'as-exam', 'asy-exam'].forEach(id => document.getElementById(id).innerHTML = examOnlyOpts);
+      ['notes-exam-filter', 'test-exam-filter', 'admin-q-filter'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = allOpts;
+      });
+      ['aq-exam', 'as-exam', 'asy-exam'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = examOnlyOpts;
+      });
     }
 
     window.refreshAllViews = function() {
       renderHome();
+      renderDailyQuiz();
       renderNotes();
       renderMockTestsList();
+      renderTestHistory();
       renderDiary();
       renderAdminLists();
     };
 
+    // वैश्विक खोज में Enter दबाने पर सीधे नोट्स में खोजें
+    document.getElementById('global-search-input')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        const q = e.target.value.trim();
+        document.getElementById('notes-search-input').value = q;
+        switchTab('notes');
+      }
+    });
+
     window.addEventListener('DOMContentLoaded', () => {
       populateSelects();
       switchAdminSubtab('questions');
-      switchTab('home');
+      renderDailyQuiz();
+      renderTestHistory();
+
+      // URL ?tab= से सीधे टैब खोलना (PWA Shortcuts)
+      const params = new URLSearchParams(window.location.search);
+      const startTab = params.get('tab');
+      const allowedTabs = ['home', 'notes', 'test', 'diary', 'admin'];
+      switchTab(allowedTabs.includes(startTab) ? startTab : 'home');
+
       setInterval(updateCountdownUI, 60000);
+      // मोबाइल पर अगर beforeinstallprompt न आए तो भी हेल्प बटन दिखाएँ
+      if (!isStandalone && /iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        const hBtn = document.getElementById('install-pwa-btn');
+        if (hBtn) { hBtn.classList.remove('hidden'); hBtn.classList.add('flex'); }
+      }
     });
   </script>
 </body>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rp8877840-ai.github.io/safalta-pariksha-hub/sitemap.xml

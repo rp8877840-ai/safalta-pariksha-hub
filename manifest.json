@@ -1,0 +1,57 @@
+{
+  "name": "सफलता परीक्षा हब — CGPSC एवं सभी प्रतियोगी परीक्षाएं",
+  "short_name": "सफलता हब",
+  "description": "CGPSC, व्यापम, SSC, रेलवे, UPSC, TET व पुलिस परीक्षाओं की तैयारी के लिए फ्री मॉक टेस्ट, PPT नोट्स, रिवीज़न डायरी और सिलेबस ट्रैकर।",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f6fa",
+  "theme_color": "#0b1e3d",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "मॉक टेस्ट शुरू करें",
+      "short_name": "मॉक टेस्ट",
+      "description": "टाइमर व नेगेटिव मार्किंग सहित अभ्यास करें",
+      "url": "./?tab=test",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "अध्ययन नोट्स देखें",
+      "short_name": "नोट्स",
+      "description": "PPT-स्टाइल विज़ुअल नोट्स व A4 प्रिंट",
+      "url": "./?tab=notes",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "रिवीज़न डायरी",
+      "short_name": "डायरी",
+      "description": "कमज़ोर प्रश्नों का पुनः अभ्यास करें",
+      "url": "./?tab=diary",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
